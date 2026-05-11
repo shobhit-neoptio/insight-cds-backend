@@ -1,0 +1,3 @@
+source_finding_code,target_finding_code,relationship_type_code,sequence,descriptor
+# Example row — delete before seeding your own data:
+ND-ADHD-I,ND-ADHD-C,DIFFERENTIAL,1,"Combined presentation requires 6+ symptoms in BOTH domains; Inattentive has <6 hyperactive-impulsive symptoms"

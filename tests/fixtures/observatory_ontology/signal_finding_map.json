@@ -1,0 +1,1578 @@
+{
+  "version": "1.0",
+  "description": "Maps signal codes to finding (disorder) codes. Used for CRO case-mode supports edges (signal → finding). Full coverage: all algorithm finding codes have at least one signal (see docs/SIGNALS_FULL_COVERAGE_IMPLEMENTATION_PLAN.md).",
+  "mappings": [
+    {
+      "signal_code": "SIG_MOOD_DEPRESSED",
+      "finding_code": "DD-MDD"
+    },
+    {
+      "signal_code": "SIG_ANHEDONIA",
+      "finding_code": "DD-MDD"
+    },
+    {
+      "signal_code": "SIG_APPETITE_WEIGHT_CHANGE",
+      "finding_code": "DD-MDD"
+    },
+    {
+      "signal_code": "SIG_SLEEP_DISTURBANCE",
+      "finding_code": "DD-MDD"
+    },
+    {
+      "signal_code": "SIG_PSYCHOMOTOR_CHANGE",
+      "finding_code": "DD-MDD"
+    },
+    {
+      "signal_code": "SIG_ENERGY_FATIGUE",
+      "finding_code": "DD-MDD"
+    },
+    {
+      "signal_code": "SIG_SELF_WORTHLESSNESS",
+      "finding_code": "DD-MDD"
+    },
+    {
+      "signal_code": "SIG_COGNITION_CONCENTRATION",
+      "finding_code": "DD-MDD"
+    },
+    {
+      "signal_code": "SIG_SAFETY_SUICIDAL_IDEATION",
+      "finding_code": "DD-MDD"
+    },
+    {
+      "signal_code": "SIG_FUNCTION_WORK",
+      "finding_code": "DD-MDD"
+    },
+    {
+      "signal_code": "SIG_ANXIETY_EXCESSIVE_WORRY",
+      "finding_code": "ANX-GAD"
+    },
+    {
+      "signal_code": "SIG_ANXIETY_UNCONTROLLABLE_WORRY",
+      "finding_code": "ANX-GAD"
+    },
+    {
+      "signal_code": "SIG_RESTLESSNESS",
+      "finding_code": "ANX-GAD"
+    },
+    {
+      "signal_code": "SIG_ENERGY_FATIGUE",
+      "finding_code": "ANX-GAD"
+    },
+    {
+      "signal_code": "SIG_COGNITION_CONCENTRATION",
+      "finding_code": "ANX-GAD"
+    },
+    {
+      "signal_code": "SIG_MOOD_IRRITABLE",
+      "finding_code": "ANX-GAD"
+    },
+    {
+      "signal_code": "SIG_ANXIETY_MUSCLE_TENSION",
+      "finding_code": "ANX-GAD"
+    },
+    {
+      "signal_code": "SIG_SLEEP_DISTURBANCE",
+      "finding_code": "ANX-GAD"
+    },
+    {
+      "signal_code": "SIG_FUNCTION_WORK",
+      "finding_code": "ANX-GAD"
+    },
+    {
+      "signal_code": "SIG_MOOD_ELEVATED",
+      "finding_code": "BD-BP1"
+    },
+    {
+      "signal_code": "SIG_MOOD_ELEVATED",
+      "finding_code": "BD-BP2"
+    },
+    {
+      "signal_code": "SIG_ACTIVITY_INCREASED",
+      "finding_code": "BD-BP1"
+    },
+    {
+      "signal_code": "SIG_ACTIVITY_INCREASED",
+      "finding_code": "BD-BP2"
+    },
+    {
+      "signal_code": "SIG_SLEEP_REDUCED_NEED",
+      "finding_code": "BD-BP1"
+    },
+    {
+      "signal_code": "SIG_MANIA_PRESSURED_SPEECH",
+      "finding_code": "BD-BP1"
+    },
+    {
+      "signal_code": "SIG_MANIA_FLIGHT_OF_IDEAS",
+      "finding_code": "BD-BP1"
+    },
+    {
+      "signal_code": "SIG_COGNITION_DISTRACTIBILITY",
+      "finding_code": "BD-BP1"
+    },
+    {
+      "signal_code": "SIG_MANIA_RISKY_BEHAVIOR",
+      "finding_code": "BD-BP1"
+    },
+    {
+      "signal_code": "SIG_MANIA_EPISODE_IMPAIRMENT",
+      "finding_code": "BD-BP1"
+    },
+    {
+      "signal_code": "SIG_MANIA_EPISODE_IMPAIRMENT",
+      "finding_code": "BD-BP2"
+    },
+    {
+      "signal_code": "SIG_MANIA_EPISODE_DURATION_MANIC",
+      "finding_code": "BD-BP1"
+    },
+    {
+      "signal_code": "SIG_MANIA_EPISODE_DURATION_HYPOMANIC",
+      "finding_code": "BD-BP2"
+    },
+    {
+      "signal_code": "SIG_MANIA_HOSPITALIZATION",
+      "finding_code": "BD-BP1"
+    },
+    {
+      "signal_code": "SIG_PANIC_ATTACK",
+      "finding_code": "ANX-PANIC"
+    },
+    {
+      "signal_code": "SIG_PANIC_PALPITATIONS",
+      "finding_code": "ANX-PANIC"
+    },
+    {
+      "signal_code": "SIG_PANIC_SHORTNESS_BREATH",
+      "finding_code": "ANX-PANIC"
+    },
+    {
+      "signal_code": "SIG_PANIC_CHEST_PAIN",
+      "finding_code": "ANX-PANIC"
+    },
+    {
+      "signal_code": "SIG_PANIC_DIZZINESS",
+      "finding_code": "ANX-PANIC"
+    },
+    {
+      "signal_code": "SIG_PANIC_DEREALIZATION",
+      "finding_code": "ANX-PANIC"
+    },
+    {
+      "signal_code": "SIG_PANIC_FEAR_LOSING_CONTROL",
+      "finding_code": "ANX-PANIC"
+    },
+    {
+      "signal_code": "SIG_PANIC_FEAR_DYING",
+      "finding_code": "ANX-PANIC"
+    },
+    {
+      "signal_code": "SIG_PANIC_ANTICIPATORY_WORRY",
+      "finding_code": "ANX-PANIC"
+    },
+    {
+      "signal_code": "SIG_PANIC_BEHAVIOR_CHANGE",
+      "finding_code": "ANX-PANIC"
+    },
+    {
+      "signal_code": "SIG_FUNCTION_CLINICALLY_SIGNIFICANT_DISTRESS",
+      "finding_code": "ANX-PANIC"
+    },
+    {
+      "signal_code": "SIG_FEAR_SOCIAL",
+      "finding_code": "ANX-SOCIAL"
+    },
+    {
+      "signal_code": "SIG_FEAR_SOCIAL_AVOIDANCE",
+      "finding_code": "ANX-SOCIAL"
+    },
+    {
+      "signal_code": "SIG_FEAR_DISPROPORTIONATE",
+      "finding_code": "ANX-SOCIAL"
+    },
+    {
+      "signal_code": "SIG_FEAR_DURATION_6MO",
+      "finding_code": "ANX-SOCIAL"
+    },
+    {
+      "signal_code": "SIG_FUNCTION_SOCIAL",
+      "finding_code": "ANX-SOCIAL"
+    },
+    {
+      "signal_code": "SIG_FEAR_AGORAPHOBIC",
+      "finding_code": "ANX-AGORA"
+    },
+    {
+      "signal_code": "SIG_FEAR_AGORAPHOBIC_AVOIDANCE",
+      "finding_code": "ANX-AGORA"
+    },
+    {
+      "signal_code": "SIG_FEAR_DURATION_6MO",
+      "finding_code": "ANX-AGORA"
+    },
+    {
+      "signal_code": "SIG_FEAR_DISPROPORTIONATE",
+      "finding_code": "ANX-AGORA"
+    },
+    {
+      "signal_code": "SIG_FUNCTION_SOCIAL",
+      "finding_code": "ANX-AGORA"
+    },
+    {
+      "signal_code": "SIG_FEAR_PHOBIC",
+      "finding_code": "ANX-SPECIFIC_PHOBIA"
+    },
+    {
+      "signal_code": "SIG_FEAR_PHOBIC_AVOIDANCE",
+      "finding_code": "ANX-SPECIFIC_PHOBIA"
+    },
+    {
+      "signal_code": "SIG_FEAR_DISPROPORTIONATE",
+      "finding_code": "ANX-SPECIFIC_PHOBIA"
+    },
+    {
+      "signal_code": "SIG_FEAR_DURATION_6MO",
+      "finding_code": "ANX-SPECIFIC_PHOBIA"
+    },
+    {
+      "signal_code": "SIG_FUNCTION_SOCIAL",
+      "finding_code": "ANX-SPECIFIC_PHOBIA"
+    },
+    {
+      "signal_code": "SIG_SAFETY_SUICIDAL_IDEATION",
+      "finding_code": "SAFETY-SUICIDE-IDEATION"
+    },
+    {
+      "signal_code": "SIG_SAFETY_SUICIDAL_IDEATION",
+      "finding_code": "SAFETY-SUICIDE-PLAN"
+    },
+    {
+      "signal_code": "SIG_SAFETY_SUICIDAL_IDEATION",
+      "finding_code": "SAFETY-SUICIDE-INTENT"
+    },
+    {
+      "signal_code": "SIG_SAFETY_ATTEMPT_HISTORY",
+      "finding_code": "SAFETY-SUICIDE-HISTORY"
+    },
+    {
+      "signal_code": "SIG_SAFETY_ATTEMPT_HISTORY",
+      "finding_code": "SAFETY-NSSI"
+    },
+    {
+      "signal_code": "SIG_SAFETY_ATTEMPT_HISTORY",
+      "finding_code": "SAFETY-SUICIDE-INTENT"
+    },
+    {
+      "signal_code": "SIG_SAFETY_SEVERE_AGITATION",
+      "finding_code": "SAFETY-VIOLENCE-IDEATION"
+    },
+    {
+      "signal_code": "SIG_SAFETY_IMPULSIVE_RISK",
+      "finding_code": "SAFETY-VIOLENCE-IDEATION"
+    },
+    {
+      "signal_code": "SIG_SAFETY_COMMAND_HALLUCINATIONS",
+      "finding_code": "SAFETY-VIOLENCE-IDEATION"
+    },
+    {
+      "signal_code": "SIG_MOOD_DEPRESSED",
+      "finding_code": "DD-PDD"
+    },
+    {
+      "signal_code": "SIG_ANHEDONIA",
+      "finding_code": "DD-PDD"
+    },
+    {
+      "signal_code": "SIG_APPETITE_WEIGHT_CHANGE",
+      "finding_code": "DD-PDD"
+    },
+    {
+      "signal_code": "SIG_SLEEP_DISTURBANCE",
+      "finding_code": "DD-PDD"
+    },
+    {
+      "signal_code": "SIG_PSYCHOMOTOR_CHANGE",
+      "finding_code": "DD-PDD"
+    },
+    {
+      "signal_code": "SIG_ENERGY_FATIGUE",
+      "finding_code": "DD-PDD"
+    },
+    {
+      "signal_code": "SIG_SELF_WORTHLESSNESS",
+      "finding_code": "DD-PDD"
+    },
+    {
+      "signal_code": "SIG_COGNITION_CONCENTRATION",
+      "finding_code": "DD-PDD"
+    },
+    {
+      "signal_code": "SIG_SAFETY_SUICIDAL_IDEATION",
+      "finding_code": "DD-PDD"
+    },
+    {
+      "signal_code": "SIG_FUNCTION_WORK",
+      "finding_code": "DD-PDD"
+    },
+    {
+      "signal_code": "SIG_MOOD_DEPRESSED",
+      "finding_code": "DD-PMDD"
+    },
+    {
+      "signal_code": "SIG_ANHEDONIA",
+      "finding_code": "DD-PMDD"
+    },
+    {
+      "signal_code": "SIG_APPETITE_WEIGHT_CHANGE",
+      "finding_code": "DD-PMDD"
+    },
+    {
+      "signal_code": "SIG_SLEEP_DISTURBANCE",
+      "finding_code": "DD-PMDD"
+    },
+    {
+      "signal_code": "SIG_PSYCHOMOTOR_CHANGE",
+      "finding_code": "DD-PMDD"
+    },
+    {
+      "signal_code": "SIG_ENERGY_FATIGUE",
+      "finding_code": "DD-PMDD"
+    },
+    {
+      "signal_code": "SIG_SELF_WORTHLESSNESS",
+      "finding_code": "DD-PMDD"
+    },
+    {
+      "signal_code": "SIG_COGNITION_CONCENTRATION",
+      "finding_code": "DD-PMDD"
+    },
+    {
+      "signal_code": "SIG_SAFETY_SUICIDAL_IDEATION",
+      "finding_code": "DD-PMDD"
+    },
+    {
+      "signal_code": "SIG_FUNCTION_WORK",
+      "finding_code": "DD-PMDD"
+    },
+    {
+      "signal_code": "SIG_MOOD_DEPRESSED",
+      "finding_code": "DD-SMIDD"
+    },
+    {
+      "signal_code": "SIG_ANHEDONIA",
+      "finding_code": "DD-SMIDD"
+    },
+    {
+      "signal_code": "SIG_APPETITE_WEIGHT_CHANGE",
+      "finding_code": "DD-SMIDD"
+    },
+    {
+      "signal_code": "SIG_SLEEP_DISTURBANCE",
+      "finding_code": "DD-SMIDD"
+    },
+    {
+      "signal_code": "SIG_PSYCHOMOTOR_CHANGE",
+      "finding_code": "DD-SMIDD"
+    },
+    {
+      "signal_code": "SIG_ENERGY_FATIGUE",
+      "finding_code": "DD-SMIDD"
+    },
+    {
+      "signal_code": "SIG_SELF_WORTHLESSNESS",
+      "finding_code": "DD-SMIDD"
+    },
+    {
+      "signal_code": "SIG_COGNITION_CONCENTRATION",
+      "finding_code": "DD-SMIDD"
+    },
+    {
+      "signal_code": "SIG_SAFETY_SUICIDAL_IDEATION",
+      "finding_code": "DD-SMIDD"
+    },
+    {
+      "signal_code": "SIG_FUNCTION_WORK",
+      "finding_code": "DD-SMIDD"
+    },
+    {
+      "signal_code": "SIG_MOOD_DEPRESSED",
+      "finding_code": "DD-DDAMC"
+    },
+    {
+      "signal_code": "SIG_ANHEDONIA",
+      "finding_code": "DD-DDAMC"
+    },
+    {
+      "signal_code": "SIG_APPETITE_WEIGHT_CHANGE",
+      "finding_code": "DD-DDAMC"
+    },
+    {
+      "signal_code": "SIG_SLEEP_DISTURBANCE",
+      "finding_code": "DD-DDAMC"
+    },
+    {
+      "signal_code": "SIG_PSYCHOMOTOR_CHANGE",
+      "finding_code": "DD-DDAMC"
+    },
+    {
+      "signal_code": "SIG_ENERGY_FATIGUE",
+      "finding_code": "DD-DDAMC"
+    },
+    {
+      "signal_code": "SIG_SELF_WORTHLESSNESS",
+      "finding_code": "DD-DDAMC"
+    },
+    {
+      "signal_code": "SIG_COGNITION_CONCENTRATION",
+      "finding_code": "DD-DDAMC"
+    },
+    {
+      "signal_code": "SIG_SAFETY_SUICIDAL_IDEATION",
+      "finding_code": "DD-DDAMC"
+    },
+    {
+      "signal_code": "SIG_FUNCTION_WORK",
+      "finding_code": "DD-DDAMC"
+    },
+    {
+      "signal_code": "SIG_MOOD_DEPRESSED",
+      "finding_code": "DD-PGD"
+    },
+    {
+      "signal_code": "SIG_ANHEDONIA",
+      "finding_code": "DD-PGD"
+    },
+    {
+      "signal_code": "SIG_APPETITE_WEIGHT_CHANGE",
+      "finding_code": "DD-PGD"
+    },
+    {
+      "signal_code": "SIG_SLEEP_DISTURBANCE",
+      "finding_code": "DD-PGD"
+    },
+    {
+      "signal_code": "SIG_PSYCHOMOTOR_CHANGE",
+      "finding_code": "DD-PGD"
+    },
+    {
+      "signal_code": "SIG_ENERGY_FATIGUE",
+      "finding_code": "DD-PGD"
+    },
+    {
+      "signal_code": "SIG_SELF_WORTHLESSNESS",
+      "finding_code": "DD-PGD"
+    },
+    {
+      "signal_code": "SIG_COGNITION_CONCENTRATION",
+      "finding_code": "DD-PGD"
+    },
+    {
+      "signal_code": "SIG_SAFETY_SUICIDAL_IDEATION",
+      "finding_code": "DD-PGD"
+    },
+    {
+      "signal_code": "SIG_FUNCTION_WORK",
+      "finding_code": "DD-PGD"
+    },
+    {
+      "signal_code": "SIG_MOOD_DEPRESSED",
+      "finding_code": "TR-OSSD"
+    },
+    {
+      "signal_code": "SIG_ANHEDONIA",
+      "finding_code": "TR-OSSD"
+    },
+    {
+      "signal_code": "SIG_APPETITE_WEIGHT_CHANGE",
+      "finding_code": "TR-OSSD"
+    },
+    {
+      "signal_code": "SIG_SLEEP_DISTURBANCE",
+      "finding_code": "TR-OSSD"
+    },
+    {
+      "signal_code": "SIG_PSYCHOMOTOR_CHANGE",
+      "finding_code": "TR-OSSD"
+    },
+    {
+      "signal_code": "SIG_ENERGY_FATIGUE",
+      "finding_code": "TR-OSSD"
+    },
+    {
+      "signal_code": "SIG_SELF_WORTHLESSNESS",
+      "finding_code": "TR-OSSD"
+    },
+    {
+      "signal_code": "SIG_COGNITION_CONCENTRATION",
+      "finding_code": "TR-OSSD"
+    },
+    {
+      "signal_code": "SIG_SAFETY_SUICIDAL_IDEATION",
+      "finding_code": "TR-OSSD"
+    },
+    {
+      "signal_code": "SIG_FUNCTION_WORK",
+      "finding_code": "TR-OSSD"
+    },
+    {
+      "signal_code": "SIG_MOOD_ELEVATED",
+      "finding_code": "BD-CYCLOTHYMIC"
+    },
+    {
+      "signal_code": "SIG_ACTIVITY_INCREASED",
+      "finding_code": "BD-CYCLOTHYMIC"
+    },
+    {
+      "signal_code": "SIG_SLEEP_REDUCED_NEED",
+      "finding_code": "BD-CYCLOTHYMIC"
+    },
+    {
+      "signal_code": "SIG_MANIA_PRESSURED_SPEECH",
+      "finding_code": "BD-CYCLOTHYMIC"
+    },
+    {
+      "signal_code": "SIG_MANIA_FLIGHT_OF_IDEAS",
+      "finding_code": "BD-CYCLOTHYMIC"
+    },
+    {
+      "signal_code": "SIG_COGNITION_DISTRACTIBILITY",
+      "finding_code": "BD-CYCLOTHYMIC"
+    },
+    {
+      "signal_code": "SIG_MANIA_RISKY_BEHAVIOR",
+      "finding_code": "BD-CYCLOTHYMIC"
+    },
+    {
+      "signal_code": "SIG_MANIA_EPISODE_IMPAIRMENT",
+      "finding_code": "BD-CYCLOTHYMIC"
+    },
+    {
+      "signal_code": "SIG_MOOD_ELEVATED",
+      "finding_code": "BD-SMIBD"
+    },
+    {
+      "signal_code": "SIG_ACTIVITY_INCREASED",
+      "finding_code": "BD-SMIBD"
+    },
+    {
+      "signal_code": "SIG_SLEEP_REDUCED_NEED",
+      "finding_code": "BD-SMIBD"
+    },
+    {
+      "signal_code": "SIG_MANIA_PRESSURED_SPEECH",
+      "finding_code": "BD-SMIBD"
+    },
+    {
+      "signal_code": "SIG_MANIA_FLIGHT_OF_IDEAS",
+      "finding_code": "BD-SMIBD"
+    },
+    {
+      "signal_code": "SIG_COGNITION_DISTRACTIBILITY",
+      "finding_code": "BD-SMIBD"
+    },
+    {
+      "signal_code": "SIG_MANIA_RISKY_BEHAVIOR",
+      "finding_code": "BD-SMIBD"
+    },
+    {
+      "signal_code": "SIG_MANIA_EPISODE_IMPAIRMENT",
+      "finding_code": "BD-SMIBD"
+    },
+    {
+      "signal_code": "SIG_MOOD_ELEVATED",
+      "finding_code": "BD-BDAMC"
+    },
+    {
+      "signal_code": "SIG_ACTIVITY_INCREASED",
+      "finding_code": "BD-BDAMC"
+    },
+    {
+      "signal_code": "SIG_SLEEP_REDUCED_NEED",
+      "finding_code": "BD-BDAMC"
+    },
+    {
+      "signal_code": "SIG_MANIA_PRESSURED_SPEECH",
+      "finding_code": "BD-BDAMC"
+    },
+    {
+      "signal_code": "SIG_MANIA_FLIGHT_OF_IDEAS",
+      "finding_code": "BD-BDAMC"
+    },
+    {
+      "signal_code": "SIG_COGNITION_DISTRACTIBILITY",
+      "finding_code": "BD-BDAMC"
+    },
+    {
+      "signal_code": "SIG_MANIA_RISKY_BEHAVIOR",
+      "finding_code": "BD-BDAMC"
+    },
+    {
+      "signal_code": "SIG_MANIA_EPISODE_IMPAIRMENT",
+      "finding_code": "BD-BDAMC"
+    },
+    {
+      "signal_code": "SIG_TRAUMA_EXPOSURE",
+      "finding_code": "TR-PTSD"
+    },
+    {
+      "signal_code": "SIG_TRAUMA_INTRUSIVE_MEMORIES",
+      "finding_code": "TR-PTSD"
+    },
+    {
+      "signal_code": "SIG_TRAUMA_FLASHBACKS",
+      "finding_code": "TR-PTSD"
+    },
+    {
+      "signal_code": "SIG_TRAUMA_NIGHTMARES",
+      "finding_code": "TR-PTSD"
+    },
+    {
+      "signal_code": "SIG_TRAUMA_AVOIDANCE",
+      "finding_code": "TR-PTSD"
+    },
+    {
+      "signal_code": "SIG_TRAUMA_NUMBING",
+      "finding_code": "TR-PTSD"
+    },
+    {
+      "signal_code": "SIG_TRAUMA_HYPERAROUSAL",
+      "finding_code": "TR-PTSD"
+    },
+    {
+      "signal_code": "SIG_TRAUMA_IRRITABILITY",
+      "finding_code": "TR-PTSD"
+    },
+    {
+      "signal_code": "SIG_TRAUMA_RECKLESS_BEHAVIOR",
+      "finding_code": "TR-PTSD"
+    },
+    {
+      "signal_code": "SIG_PSYCH_SOCIAL_WITHDRAWAL",
+      "finding_code": "SCHIZ-STYP"
+    },
+    {
+      "signal_code": "SIG_PSYCH_NEGATIVE_SYMPTOMS",
+      "finding_code": "SCHIZ-STYP"
+    },
+    {
+      "signal_code": "SIG_PSYCH_DISORGANIZED_SPEECH",
+      "finding_code": "SCHIZ-STYP"
+    },
+    {
+      "signal_code": "SIG_PSYCH_DELUSIONS",
+      "finding_code": "SCHIZ-DELUS"
+    },
+    {
+      "signal_code": "SIG_FUNCTION_CLINICALLY_SIGNIFICANT_DISTRESS",
+      "finding_code": "SCHIZ-DELUS"
+    },
+    {
+      "signal_code": "SIG_PSYCH_DELUSIONS",
+      "finding_code": "SCHIZ-BRIEF"
+    },
+    {
+      "signal_code": "SIG_PSYCH_HALLUCINATIONS",
+      "finding_code": "SCHIZ-BRIEF"
+    },
+    {
+      "signal_code": "SIG_PSYCH_DELUSIONS",
+      "finding_code": "SCHIZ-FORM"
+    },
+    {
+      "signal_code": "SIG_PSYCH_HALLUCINATIONS",
+      "finding_code": "SCHIZ-FORM"
+    },
+    {
+      "signal_code": "SIG_PSYCH_DISORGANIZED_SPEECH",
+      "finding_code": "SCHIZ-FORM"
+    },
+    {
+      "signal_code": "SIG_PSYCH_NEGATIVE_SYMPTOMS",
+      "finding_code": "SCHIZ-FORM"
+    },
+    {
+      "signal_code": "SIG_PSYCH_DELUSIONS",
+      "finding_code": "SCHIZ-SCHIZ"
+    },
+    {
+      "signal_code": "SIG_PSYCH_HALLUCINATIONS",
+      "finding_code": "SCHIZ-SCHIZ"
+    },
+    {
+      "signal_code": "SIG_PSYCH_DISORGANIZED_SPEECH",
+      "finding_code": "SCHIZ-SCHIZ"
+    },
+    {
+      "signal_code": "SIG_PSYCH_DISORGANIZED_BEHAVIOR",
+      "finding_code": "SCHIZ-SCHIZ"
+    },
+    {
+      "signal_code": "SIG_PSYCH_NEGATIVE_SYMPTOMS",
+      "finding_code": "SCHIZ-SCHIZ"
+    },
+    {
+      "signal_code": "SIG_PSYCH_DELUSIONS",
+      "finding_code": "SCHIZ-SAFF-BP"
+    },
+    {
+      "signal_code": "SIG_PSYCH_HALLUCINATIONS",
+      "finding_code": "SCHIZ-SAFF-BP"
+    },
+    {
+      "signal_code": "SIG_MOOD_ELEVATED",
+      "finding_code": "SCHIZ-SAFF-BP"
+    },
+    {
+      "signal_code": "SIG_PSYCH_DELUSIONS",
+      "finding_code": "SCHIZ-SAFF-DEP"
+    },
+    {
+      "signal_code": "SIG_PSYCH_HALLUCINATIONS",
+      "finding_code": "SCHIZ-SAFF-DEP"
+    },
+    {
+      "signal_code": "SIG_MOOD_DEPRESSED",
+      "finding_code": "SCHIZ-SAFF-DEP"
+    },
+    {
+      "signal_code": "SIG_PSYCH_DELUSIONS",
+      "finding_code": "SCHIZ-SUBST"
+    },
+    {
+      "signal_code": "SIG_PSYCH_HALLUCINATIONS",
+      "finding_code": "SCHIZ-SUBST"
+    },
+    {
+      "signal_code": "SIG_DIFFERENTIAL_SUBSTANCE_INDUCED",
+      "finding_code": "SCHIZ-SUBST"
+    },
+    {
+      "signal_code": "SIG_PSYCH_DELUSIONS",
+      "finding_code": "SCHIZ-MED"
+    },
+    {
+      "signal_code": "SIG_PSYCH_HALLUCINATIONS",
+      "finding_code": "SCHIZ-MED"
+    },
+    {
+      "signal_code": "SIG_DIFFERENTIAL_MEDICAL_CONDITION",
+      "finding_code": "SCHIZ-MED"
+    },
+    {
+      "signal_code": "SIG_OCD_OBSESSIONS",
+      "finding_code": "OCD-OCD"
+    },
+    {
+      "signal_code": "SIG_OCD_COMPULSIONS",
+      "finding_code": "OCD-OCD"
+    },
+    {
+      "signal_code": "SIG_OCD_INTRUSIVE_THOUGHTS",
+      "finding_code": "OCD-OCD"
+    },
+    {
+      "signal_code": "SIG_BODY_IMAGE_DISTORTION",
+      "finding_code": "OCD-BDD"
+    },
+    {
+      "signal_code": "SIG_OCD_OBSESSIONS",
+      "finding_code": "OCD-BDD"
+    },
+    {
+      "signal_code": "SIG_OCD_OBSESSIONS",
+      "finding_code": "OCD-HD"
+    },
+    {
+      "signal_code": "SIG_OCD_COMPULSIONS",
+      "finding_code": "OCD-HD"
+    },
+    {
+      "signal_code": "SIG_OCD_COMPULSIONS",
+      "finding_code": "OCD-TTM"
+    },
+    {
+      "signal_code": "SIG_OCD_COMPULSIONS",
+      "finding_code": "OCD-EPD"
+    },
+    {
+      "signal_code": "SIG_OCD_OBSESSIONS",
+      "finding_code": "OCD-SMIOD"
+    },
+    {
+      "signal_code": "SIG_OCD_COMPULSIONS",
+      "finding_code": "OCD-SMIOD"
+    },
+    {
+      "signal_code": "SIG_OCD_OBSESSIONS",
+      "finding_code": "OCD-OCDMC"
+    },
+    {
+      "signal_code": "SIG_OCD_COMPULSIONS",
+      "finding_code": "OCD-OCDMC"
+    },
+    {
+      "signal_code": "SIG_DISSOCIATION_IDENTITY_DISRUPTION",
+      "finding_code": "DIS-DID"
+    },
+    {
+      "signal_code": "SIG_DISSOCIATION_AMNESIA",
+      "finding_code": "DIS-DID"
+    },
+    {
+      "signal_code": "SIG_DISSOCIATION_AMNESIA",
+      "finding_code": "DIS-DA"
+    },
+    {
+      "signal_code": "SIG_DISSOCIATION_AMNESIA",
+      "finding_code": "DIS-DAF"
+    },
+    {
+      "signal_code": "SIG_DISSOCIATION_DEPERSONALIZATION",
+      "finding_code": "DIS-DDD"
+    },
+    {
+      "signal_code": "SIG_DISSOCIATION_DEREALIZATION",
+      "finding_code": "DIS-DDD"
+    },
+    {
+      "signal_code": "SIG_SUBSTANCE_USE",
+      "finding_code": "SUBST-ALC-MILD"
+    },
+    {
+      "signal_code": "SIG_SUBSTANCE_LOSS_OF_CONTROL",
+      "finding_code": "SUBST-ALC-MILD"
+    },
+    {
+      "signal_code": "SIG_SUBSTANCE_CONTINUED_DESPITE_HARM",
+      "finding_code": "SUBST-ALC-MILD"
+    },
+    {
+      "signal_code": "SIG_SUBSTANCE_USE",
+      "finding_code": "SUBST-ALC-MOD"
+    },
+    {
+      "signal_code": "SIG_SUBSTANCE_LOSS_OF_CONTROL",
+      "finding_code": "SUBST-ALC-MOD"
+    },
+    {
+      "signal_code": "SIG_SUBSTANCE_CONTINUED_DESPITE_HARM",
+      "finding_code": "SUBST-ALC-MOD"
+    },
+    {
+      "signal_code": "SIG_SUBSTANCE_USE",
+      "finding_code": "SUBST-ALC-SEV"
+    },
+    {
+      "signal_code": "SIG_SUBSTANCE_LOSS_OF_CONTROL",
+      "finding_code": "SUBST-ALC-SEV"
+    },
+    {
+      "signal_code": "SIG_SUBSTANCE_CONTINUED_DESPITE_HARM",
+      "finding_code": "SUBST-ALC-SEV"
+    },
+    {
+      "signal_code": "SIG_SUBSTANCE_USE",
+      "finding_code": "SUBST-CANN-MILD"
+    },
+    {
+      "signal_code": "SIG_SUBSTANCE_LOSS_OF_CONTROL",
+      "finding_code": "SUBST-CANN-MILD"
+    },
+    {
+      "signal_code": "SIG_SUBSTANCE_CONTINUED_DESPITE_HARM",
+      "finding_code": "SUBST-CANN-MILD"
+    },
+    {
+      "signal_code": "SIG_SUBSTANCE_USE",
+      "finding_code": "SUBST-CANN-MOD"
+    },
+    {
+      "signal_code": "SIG_SUBSTANCE_LOSS_OF_CONTROL",
+      "finding_code": "SUBST-CANN-MOD"
+    },
+    {
+      "signal_code": "SIG_SUBSTANCE_CONTINUED_DESPITE_HARM",
+      "finding_code": "SUBST-CANN-MOD"
+    },
+    {
+      "signal_code": "SIG_SUBSTANCE_USE",
+      "finding_code": "SUBST-CANN-SEV"
+    },
+    {
+      "signal_code": "SIG_SUBSTANCE_LOSS_OF_CONTROL",
+      "finding_code": "SUBST-CANN-SEV"
+    },
+    {
+      "signal_code": "SIG_SUBSTANCE_CONTINUED_DESPITE_HARM",
+      "finding_code": "SUBST-CANN-SEV"
+    },
+    {
+      "signal_code": "SIG_SUBSTANCE_USE",
+      "finding_code": "SUBST-OPI-MILD"
+    },
+    {
+      "signal_code": "SIG_SUBSTANCE_LOSS_OF_CONTROL",
+      "finding_code": "SUBST-OPI-MILD"
+    },
+    {
+      "signal_code": "SIG_SUBSTANCE_CONTINUED_DESPITE_HARM",
+      "finding_code": "SUBST-OPI-MILD"
+    },
+    {
+      "signal_code": "SIG_SUBSTANCE_USE",
+      "finding_code": "SUBST-OPI-MOD"
+    },
+    {
+      "signal_code": "SIG_SUBSTANCE_LOSS_OF_CONTROL",
+      "finding_code": "SUBST-OPI-MOD"
+    },
+    {
+      "signal_code": "SIG_SUBSTANCE_CONTINUED_DESPITE_HARM",
+      "finding_code": "SUBST-OPI-MOD"
+    },
+    {
+      "signal_code": "SIG_SUBSTANCE_USE",
+      "finding_code": "SUBST-OPI-SEV"
+    },
+    {
+      "signal_code": "SIG_SUBSTANCE_LOSS_OF_CONTROL",
+      "finding_code": "SUBST-OPI-SEV"
+    },
+    {
+      "signal_code": "SIG_SUBSTANCE_CONTINUED_DESPITE_HARM",
+      "finding_code": "SUBST-OPI-SEV"
+    },
+    {
+      "signal_code": "SIG_SUBSTANCE_USE",
+      "finding_code": "SUBST-COC-MILD"
+    },
+    {
+      "signal_code": "SIG_SUBSTANCE_LOSS_OF_CONTROL",
+      "finding_code": "SUBST-COC-MILD"
+    },
+    {
+      "signal_code": "SIG_SUBSTANCE_CONTINUED_DESPITE_HARM",
+      "finding_code": "SUBST-COC-MILD"
+    },
+    {
+      "signal_code": "SIG_SUBSTANCE_USE",
+      "finding_code": "SUBST-COC-MOD"
+    },
+    {
+      "signal_code": "SIG_SUBSTANCE_LOSS_OF_CONTROL",
+      "finding_code": "SUBST-COC-MOD"
+    },
+    {
+      "signal_code": "SIG_SUBSTANCE_CONTINUED_DESPITE_HARM",
+      "finding_code": "SUBST-COC-MOD"
+    },
+    {
+      "signal_code": "SIG_SUBSTANCE_USE",
+      "finding_code": "SUBST-COC-SEV"
+    },
+    {
+      "signal_code": "SIG_SUBSTANCE_LOSS_OF_CONTROL",
+      "finding_code": "SUBST-COC-SEV"
+    },
+    {
+      "signal_code": "SIG_SUBSTANCE_CONTINUED_DESPITE_HARM",
+      "finding_code": "SUBST-COC-SEV"
+    },
+    {
+      "signal_code": "SIG_SUBSTANCE_USE",
+      "finding_code": "SUBST-AMP-MILD"
+    },
+    {
+      "signal_code": "SIG_SUBSTANCE_LOSS_OF_CONTROL",
+      "finding_code": "SUBST-AMP-MILD"
+    },
+    {
+      "signal_code": "SIG_SUBSTANCE_CONTINUED_DESPITE_HARM",
+      "finding_code": "SUBST-AMP-MILD"
+    },
+    {
+      "signal_code": "SIG_SUBSTANCE_USE",
+      "finding_code": "SUBST-AMP-MOD"
+    },
+    {
+      "signal_code": "SIG_SUBSTANCE_LOSS_OF_CONTROL",
+      "finding_code": "SUBST-AMP-MOD"
+    },
+    {
+      "signal_code": "SIG_SUBSTANCE_CONTINUED_DESPITE_HARM",
+      "finding_code": "SUBST-AMP-MOD"
+    },
+    {
+      "signal_code": "SIG_SUBSTANCE_USE",
+      "finding_code": "SUBST-AMP-SEV"
+    },
+    {
+      "signal_code": "SIG_SUBSTANCE_LOSS_OF_CONTROL",
+      "finding_code": "SUBST-AMP-SEV"
+    },
+    {
+      "signal_code": "SIG_SUBSTANCE_CONTINUED_DESPITE_HARM",
+      "finding_code": "SUBST-AMP-SEV"
+    },
+    {
+      "signal_code": "SIG_SUBSTANCE_USE",
+      "finding_code": "SUBST-SED-MILD"
+    },
+    {
+      "signal_code": "SIG_SUBSTANCE_LOSS_OF_CONTROL",
+      "finding_code": "SUBST-SED-MILD"
+    },
+    {
+      "signal_code": "SIG_SUBSTANCE_CONTINUED_DESPITE_HARM",
+      "finding_code": "SUBST-SED-MILD"
+    },
+    {
+      "signal_code": "SIG_SUBSTANCE_USE",
+      "finding_code": "SUBST-SED-MOD"
+    },
+    {
+      "signal_code": "SIG_SUBSTANCE_LOSS_OF_CONTROL",
+      "finding_code": "SUBST-SED-MOD"
+    },
+    {
+      "signal_code": "SIG_SUBSTANCE_CONTINUED_DESPITE_HARM",
+      "finding_code": "SUBST-SED-MOD"
+    },
+    {
+      "signal_code": "SIG_SUBSTANCE_USE",
+      "finding_code": "SUBST-SED-SEV"
+    },
+    {
+      "signal_code": "SIG_SUBSTANCE_LOSS_OF_CONTROL",
+      "finding_code": "SUBST-SED-SEV"
+    },
+    {
+      "signal_code": "SIG_SUBSTANCE_CONTINUED_DESPITE_HARM",
+      "finding_code": "SUBST-SED-SEV"
+    },
+    {
+      "signal_code": "SIG_SUBSTANCE_USE",
+      "finding_code": "SUBST-TOB-MILD"
+    },
+    {
+      "signal_code": "SIG_SUBSTANCE_LOSS_OF_CONTROL",
+      "finding_code": "SUBST-TOB-MILD"
+    },
+    {
+      "signal_code": "SIG_SUBSTANCE_CONTINUED_DESPITE_HARM",
+      "finding_code": "SUBST-TOB-MILD"
+    },
+    {
+      "signal_code": "SIG_SUBSTANCE_USE",
+      "finding_code": "SUBST-TOB-MOD"
+    },
+    {
+      "signal_code": "SIG_SUBSTANCE_LOSS_OF_CONTROL",
+      "finding_code": "SUBST-TOB-MOD"
+    },
+    {
+      "signal_code": "SIG_SUBSTANCE_CONTINUED_DESPITE_HARM",
+      "finding_code": "SUBST-TOB-MOD"
+    },
+    {
+      "signal_code": "SIG_SUBSTANCE_USE",
+      "finding_code": "SUBST-TOB-SEV"
+    },
+    {
+      "signal_code": "SIG_SUBSTANCE_LOSS_OF_CONTROL",
+      "finding_code": "SUBST-TOB-SEV"
+    },
+    {
+      "signal_code": "SIG_SUBSTANCE_CONTINUED_DESPITE_HARM",
+      "finding_code": "SUBST-TOB-SEV"
+    },
+    {
+      "signal_code": "SIG_SUBSTANCE_USE",
+      "finding_code": "SUBST-HAL-MILD"
+    },
+    {
+      "signal_code": "SIG_SUBSTANCE_LOSS_OF_CONTROL",
+      "finding_code": "SUBST-HAL-MILD"
+    },
+    {
+      "signal_code": "SIG_SUBSTANCE_CONTINUED_DESPITE_HARM",
+      "finding_code": "SUBST-HAL-MILD"
+    },
+    {
+      "signal_code": "SIG_SUBSTANCE_USE",
+      "finding_code": "SUBST-HAL-MOD"
+    },
+    {
+      "signal_code": "SIG_SUBSTANCE_LOSS_OF_CONTROL",
+      "finding_code": "SUBST-HAL-MOD"
+    },
+    {
+      "signal_code": "SIG_SUBSTANCE_CONTINUED_DESPITE_HARM",
+      "finding_code": "SUBST-HAL-MOD"
+    },
+    {
+      "signal_code": "SIG_SUBSTANCE_USE",
+      "finding_code": "SUBST-HAL-SEV"
+    },
+    {
+      "signal_code": "SIG_SUBSTANCE_LOSS_OF_CONTROL",
+      "finding_code": "SUBST-HAL-SEV"
+    },
+    {
+      "signal_code": "SIG_SUBSTANCE_CONTINUED_DESPITE_HARM",
+      "finding_code": "SUBST-HAL-SEV"
+    },
+    {
+      "signal_code": "SIG_SUBSTANCE_USE",
+      "finding_code": "SUBST-INH-MILD"
+    },
+    {
+      "signal_code": "SIG_SUBSTANCE_LOSS_OF_CONTROL",
+      "finding_code": "SUBST-INH-MILD"
+    },
+    {
+      "signal_code": "SIG_SUBSTANCE_CONTINUED_DESPITE_HARM",
+      "finding_code": "SUBST-INH-MILD"
+    },
+    {
+      "signal_code": "SIG_SUBSTANCE_USE",
+      "finding_code": "SUBST-INH-MOD"
+    },
+    {
+      "signal_code": "SIG_SUBSTANCE_LOSS_OF_CONTROL",
+      "finding_code": "SUBST-INH-MOD"
+    },
+    {
+      "signal_code": "SIG_SUBSTANCE_CONTINUED_DESPITE_HARM",
+      "finding_code": "SUBST-INH-MOD"
+    },
+    {
+      "signal_code": "SIG_SUBSTANCE_USE",
+      "finding_code": "SUBST-INH-SEV"
+    },
+    {
+      "signal_code": "SIG_SUBSTANCE_LOSS_OF_CONTROL",
+      "finding_code": "SUBST-INH-SEV"
+    },
+    {
+      "signal_code": "SIG_SUBSTANCE_CONTINUED_DESPITE_HARM",
+      "finding_code": "SUBST-INH-SEV"
+    },
+    {
+      "signal_code": "SIG_SUBSTANCE_USE",
+      "finding_code": "SUBST-PCP-MILD"
+    },
+    {
+      "signal_code": "SIG_SUBSTANCE_LOSS_OF_CONTROL",
+      "finding_code": "SUBST-PCP-MILD"
+    },
+    {
+      "signal_code": "SIG_SUBSTANCE_CONTINUED_DESPITE_HARM",
+      "finding_code": "SUBST-PCP-MILD"
+    },
+    {
+      "signal_code": "SIG_SUBSTANCE_USE",
+      "finding_code": "SUBST-PCP-MOD"
+    },
+    {
+      "signal_code": "SIG_SUBSTANCE_LOSS_OF_CONTROL",
+      "finding_code": "SUBST-PCP-MOD"
+    },
+    {
+      "signal_code": "SIG_SUBSTANCE_CONTINUED_DESPITE_HARM",
+      "finding_code": "SUBST-PCP-MOD"
+    },
+    {
+      "signal_code": "SIG_SUBSTANCE_USE",
+      "finding_code": "SUBST-PCP-SEV"
+    },
+    {
+      "signal_code": "SIG_SUBSTANCE_LOSS_OF_CONTROL",
+      "finding_code": "SUBST-PCP-SEV"
+    },
+    {
+      "signal_code": "SIG_SUBSTANCE_CONTINUED_DESPITE_HARM",
+      "finding_code": "SUBST-PCP-SEV"
+    },
+    {
+      "signal_code": "SIG_SUBSTANCE_USE",
+      "finding_code": "SUBST-OTH-MILD"
+    },
+    {
+      "signal_code": "SIG_SUBSTANCE_LOSS_OF_CONTROL",
+      "finding_code": "SUBST-OTH-MILD"
+    },
+    {
+      "signal_code": "SIG_SUBSTANCE_CONTINUED_DESPITE_HARM",
+      "finding_code": "SUBST-OTH-MILD"
+    },
+    {
+      "signal_code": "SIG_SUBSTANCE_USE",
+      "finding_code": "SUBST-OTH-MOD"
+    },
+    {
+      "signal_code": "SIG_SUBSTANCE_LOSS_OF_CONTROL",
+      "finding_code": "SUBST-OTH-MOD"
+    },
+    {
+      "signal_code": "SIG_SUBSTANCE_CONTINUED_DESPITE_HARM",
+      "finding_code": "SUBST-OTH-MOD"
+    },
+    {
+      "signal_code": "SIG_SUBSTANCE_USE",
+      "finding_code": "SUBST-OTH-SEV"
+    },
+    {
+      "signal_code": "SIG_SUBSTANCE_LOSS_OF_CONTROL",
+      "finding_code": "SUBST-OTH-SEV"
+    },
+    {
+      "signal_code": "SIG_SUBSTANCE_CONTINUED_DESPITE_HARM",
+      "finding_code": "SUBST-OTH-SEV"
+    },
+    {
+      "signal_code": "SIG_SLEEP_INSOMNIA",
+      "finding_code": "SW-INSOMNIA"
+    },
+    {
+      "signal_code": "SIG_FUNCTION_CLINICALLY_SIGNIFICANT_DISTRESS",
+      "finding_code": "SW-INSOMNIA"
+    },
+    {
+      "signal_code": "SIG_SLEEP_HYPERSOMNIA",
+      "finding_code": "SW-HYPERSOMNIA"
+    },
+    {
+      "signal_code": "SIG_FUNCTION_CLINICALLY_SIGNIFICANT_DISTRESS",
+      "finding_code": "SW-HYPERSOMNIA"
+    },
+    {
+      "signal_code": "SIG_SLEEP_DISTURBANCE",
+      "finding_code": "SW-CIRCADIAN"
+    },
+    {
+      "signal_code": "SIG_FUNCTION_CLINICALLY_SIGNIFICANT_DISTRESS",
+      "finding_code": "SW-CIRCADIAN"
+    },
+    {
+      "signal_code": "SIG_SLEEP_DISTURBANCE",
+      "finding_code": "SW-NREM-SW"
+    },
+    {
+      "signal_code": "SIG_SLEEP_DISTURBANCE",
+      "finding_code": "SW-NREM-ST"
+    },
+    {
+      "signal_code": "SIG_SLEEP_NIGHTMARES",
+      "finding_code": "SW-NIGHTMARE"
+    },
+    {
+      "signal_code": "SIG_SLEEP_DISTURBANCE",
+      "finding_code": "SW-NIGHTMARE"
+    },
+    {
+      "signal_code": "SIG_SLEEP_DISTURBANCE",
+      "finding_code": "SW-OSA-SCREEN"
+    },
+    {
+      "signal_code": "SIG_FUNCTION_CLINICALLY_SIGNIFICANT_DISTRESS",
+      "finding_code": "SW-OSA-SCREEN"
+    },
+    {
+      "signal_code": "SIG_SLEEP_DISTURBANCE",
+      "finding_code": "SW-NARCO-SCREEN"
+    },
+    {
+      "signal_code": "SIG_FUNCTION_CLINICALLY_SIGNIFICANT_DISTRESS",
+      "finding_code": "SW-NARCO-SCREEN"
+    },
+    {
+      "signal_code": "SIG_SLEEP_DISTURBANCE",
+      "finding_code": "SW-RBD-SCREEN"
+    },
+    {
+      "signal_code": "SIG_FUNCTION_CLINICALLY_SIGNIFICANT_DISTRESS",
+      "finding_code": "SW-RBD-SCREEN"
+    },
+    {
+      "signal_code": "SIG_RESTRICTIVE_EATING",
+      "finding_code": "ED-AN"
+    },
+    {
+      "signal_code": "SIG_APPETITE_DECREASE",
+      "finding_code": "ED-AN"
+    },
+    {
+      "signal_code": "SIG_WEIGHT_LOSS",
+      "finding_code": "ED-AN"
+    },
+    {
+      "signal_code": "SIG_BODY_IMAGE_DISTORTION",
+      "finding_code": "ED-AN"
+    },
+    {
+      "signal_code": "SIG_FUNCTION_CLINICALLY_SIGNIFICANT_DISTRESS",
+      "finding_code": "ED-AN"
+    },
+    {
+      "signal_code": "SIG_BINGE_EATING",
+      "finding_code": "ED-BN"
+    },
+    {
+      "signal_code": "SIG_PURGING_BEHAVIOR",
+      "finding_code": "ED-BN"
+    },
+    {
+      "signal_code": "SIG_BODY_IMAGE_DISTORTION",
+      "finding_code": "ED-BN"
+    },
+    {
+      "signal_code": "SIG_FUNCTION_CLINICALLY_SIGNIFICANT_DISTRESS",
+      "finding_code": "ED-BN"
+    },
+    {
+      "signal_code": "SIG_BINGE_EATING",
+      "finding_code": "ED-BED"
+    },
+    {
+      "signal_code": "SIG_FUNCTION_CLINICALLY_SIGNIFICANT_DISTRESS",
+      "finding_code": "ED-BED"
+    },
+    {
+      "signal_code": "SIG_RESTRICTIVE_EATING",
+      "finding_code": "ED-ARFID"
+    },
+    {
+      "signal_code": "SIG_APPETITE_DECREASE",
+      "finding_code": "ED-ARFID"
+    },
+    {
+      "signal_code": "SIG_FUNCTION_CLINICALLY_SIGNIFICANT_DISTRESS",
+      "finding_code": "ED-ARFID"
+    },
+    {
+      "signal_code": "SIG_TRAUMA_EXPOSURE",
+      "finding_code": "TR-ASD"
+    },
+    {
+      "signal_code": "SIG_TRAUMA_INTRUSIVE_MEMORIES",
+      "finding_code": "TR-ASD"
+    },
+    {
+      "signal_code": "SIG_TRAUMA_FLASHBACKS",
+      "finding_code": "TR-ASD"
+    },
+    {
+      "signal_code": "SIG_TRAUMA_NIGHTMARES",
+      "finding_code": "TR-ASD"
+    },
+    {
+      "signal_code": "SIG_TRAUMA_AVOIDANCE",
+      "finding_code": "TR-ASD"
+    },
+    {
+      "signal_code": "SIG_TRAUMA_NUMBING",
+      "finding_code": "TR-ASD"
+    },
+    {
+      "signal_code": "SIG_TRAUMA_HYPERAROUSAL",
+      "finding_code": "TR-ASD"
+    },
+    {
+      "signal_code": "SIG_TRAUMA_IRRITABILITY",
+      "finding_code": "TR-ASD"
+    },
+    {
+      "signal_code": "SIG_TRAUMA_RECKLESS_BEHAVIOR",
+      "finding_code": "TR-ASD"
+    },
+    {
+      "signal_code": "SIG_FEAR_SEPARATION",
+      "finding_code": "ANX-SEPARATION"
+    },
+    {
+      "signal_code": "SIG_ANXIETY_EXCESSIVE_WORRY",
+      "finding_code": "ANX-SEPARATION"
+    },
+    {
+      "signal_code": "SIG_FUNCTION_CLINICALLY_SIGNIFICANT_DISTRESS",
+      "finding_code": "ANX-SEPARATION"
+    },
+    {
+      "signal_code": "SIG_FEAR_SOCIAL",
+      "finding_code": "ANX-SELECTIVE_MUTISM"
+    },
+    {
+      "signal_code": "SIG_FEAR_SOCIAL_AVOIDANCE",
+      "finding_code": "ANX-SELECTIVE_MUTISM"
+    },
+    {
+      "signal_code": "SIG_FUNCTION_SOCIAL",
+      "finding_code": "ANX-SELECTIVE_MUTISM"
+    },
+    {
+      "signal_code": "SIG_SELF_IDENTITY_DISTURBANCE",
+      "finding_code": "GD-ADOLESCENT-ADULT"
+    },
+    {
+      "signal_code": "SIG_FUNCTION_CLINICALLY_SIGNIFICANT_DISTRESS",
+      "finding_code": "GD-ADOLESCENT-ADULT"
+    },
+    {
+      "signal_code": "SIG_MOOD_DEPRESSED",
+      "finding_code": "TR-AD-DEP"
+    },
+    {
+      "signal_code": "SIG_SLEEP_DISTURBANCE",
+      "finding_code": "TR-AD-DEP"
+    },
+    {
+      "signal_code": "SIG_COGNITION_CONCENTRATION",
+      "finding_code": "TR-AD-DEP"
+    },
+    {
+      "signal_code": "SIG_FUNCTION_CLINICALLY_SIGNIFICANT_DISTRESS",
+      "finding_code": "TR-AD-DEP"
+    },
+    {
+      "signal_code": "SIG_ANXIETY_EXCESSIVE_WORRY",
+      "finding_code": "TR-AD-ANX"
+    },
+    {
+      "signal_code": "SIG_ANXIETY_UNCONTROLLABLE_WORRY",
+      "finding_code": "TR-AD-ANX"
+    },
+    {
+      "signal_code": "SIG_SLEEP_DISTURBANCE",
+      "finding_code": "TR-AD-ANX"
+    },
+    {
+      "signal_code": "SIG_COGNITION_CONCENTRATION",
+      "finding_code": "TR-AD-ANX"
+    },
+    {
+      "signal_code": "SIG_FUNCTION_CLINICALLY_SIGNIFICANT_DISTRESS",
+      "finding_code": "TR-AD-ANX"
+    },
+    {
+      "signal_code": "SIG_MOOD_DEPRESSED",
+      "finding_code": "TR-AD-MIX"
+    },
+    {
+      "signal_code": "SIG_ANXIETY_EXCESSIVE_WORRY",
+      "finding_code": "TR-AD-MIX"
+    },
+    {
+      "signal_code": "SIG_ANXIETY_UNCONTROLLABLE_WORRY",
+      "finding_code": "TR-AD-MIX"
+    },
+    {
+      "signal_code": "SIG_SLEEP_DISTURBANCE",
+      "finding_code": "TR-AD-MIX"
+    },
+    {
+      "signal_code": "SIG_COGNITION_CONCENTRATION",
+      "finding_code": "TR-AD-MIX"
+    },
+    {
+      "signal_code": "SIG_FUNCTION_CLINICALLY_SIGNIFICANT_DISTRESS",
+      "finding_code": "TR-AD-MIX"
+    },
+    {
+      "signal_code": "SIG_ANXIETY_EXCESSIVE_WORRY",
+      "finding_code": "TR-AD-CON"
+    },
+    {
+      "signal_code": "SIG_ANXIETY_UNCONTROLLABLE_WORRY",
+      "finding_code": "TR-AD-CON"
+    },
+    {
+      "signal_code": "SIG_COGNITION_CONCENTRATION",
+      "finding_code": "TR-AD-CON"
+    },
+    {
+      "signal_code": "SIG_FUNCTION_CLINICALLY_SIGNIFICANT_DISTRESS",
+      "finding_code": "TR-AD-CON"
+    },
+    {
+      "signal_code": "SIG_MOOD_DEPRESSED",
+      "finding_code": "TR-AD-MEC"
+    },
+    {
+      "signal_code": "SIG_ANXIETY_EXCESSIVE_WORRY",
+      "finding_code": "TR-AD-MEC"
+    },
+    {
+      "signal_code": "SIG_SLEEP_DISTURBANCE",
+      "finding_code": "TR-AD-MEC"
+    },
+    {
+      "signal_code": "SIG_COGNITION_CONCENTRATION",
+      "finding_code": "TR-AD-MEC"
+    },
+    {
+      "signal_code": "SIG_FUNCTION_CLINICALLY_SIGNIFICANT_DISTRESS",
+      "finding_code": "TR-AD-MEC"
+    },
+    {
+      "signal_code": "SIG_MOOD_DEPRESSED",
+      "finding_code": "TR-AD-UNS"
+    },
+    {
+      "signal_code": "SIG_ANXIETY_EXCESSIVE_WORRY",
+      "finding_code": "TR-AD-UNS"
+    },
+    {
+      "signal_code": "SIG_ANXIETY_UNCONTROLLABLE_WORRY",
+      "finding_code": "TR-AD-UNS"
+    },
+    {
+      "signal_code": "SIG_SLEEP_DISTURBANCE",
+      "finding_code": "TR-AD-UNS"
+    },
+    {
+      "signal_code": "SIG_COGNITION_CONCENTRATION",
+      "finding_code": "TR-AD-UNS"
+    },
+    {
+      "signal_code": "SIG_FUNCTION_CLINICALLY_SIGNIFICANT_DISTRESS",
+      "finding_code": "TR-AD-UNS"
+    },
+    {
+      "signal_code": "SIG_ANXIETY_EXCESSIVE_WORRY",
+      "finding_code": "ANX-SMIAX"
+    },
+    {
+      "signal_code": "SIG_ANXIETY_AUTONOMIC_AROUSAL",
+      "finding_code": "ANX-SMIAX"
+    },
+    {
+      "signal_code": "SIG_FUNCTION_CLINICALLY_SIGNIFICANT_DISTRESS",
+      "finding_code": "ANX-SMIAX"
+    },
+    {
+      "signal_code": "SIG_ANXIETY_EXCESSIVE_WORRY",
+      "finding_code": "ANX-AXDMC"
+    },
+    {
+      "signal_code": "SIG_ANXIETY_AUTONOMIC_AROUSAL",
+      "finding_code": "ANX-AXDMC"
+    },
+    {
+      "signal_code": "SIG_FUNCTION_CLINICALLY_SIGNIFICANT_DISTRESS",
+      "finding_code": "ANX-AXDMC"
+    },
+    {
+      "signal_code": "SIG_ANXIETY_EXCESSIVE_WORRY",
+      "finding_code": "ANX-OSAX"
+    },
+    {
+      "signal_code": "SIG_ANXIETY_AUTONOMIC_AROUSAL",
+      "finding_code": "ANX-OSAX"
+    },
+    {
+      "signal_code": "SIG_FUNCTION_CLINICALLY_SIGNIFICANT_DISTRESS",
+      "finding_code": "ANX-OSAX"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{% set d = entry.block.data %}
+{% if d.summary %}
+  <p>{{ d.summary }}</p>
+{% else %}
+  <p class="muted small">No presenting summary available from the assessment.</p>
+{% endif %}
+{% if d.voice_excerpts %}
+  <h3>Patient voice excerpts</h3>
+  <ul>
+    {% for excerpt in d.voice_excerpts %}
+      <li class="narrative">{{ excerpt }}</li>
+    {% endfor %}
+  </ul>
+{% endif %}

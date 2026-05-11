@@ -1,0 +1,77 @@
+{% import 'pdf/blocks/_criterion_macros.html.j2' as m %}
+{% set cfg = entry.config or {} %}
+{% set show_icd10 = cfg.get('show_icd10', True) %}
+{% set items = entry.block.get('items') or [] %}
+
+{% macro rel_label(code) -%}
+  {%- set u = (code or '') | upper -%}
+  {%- if 'DIFF' in u -%}Differential diagnoses
+  {%- elif 'REL' in u or 'CO' in u -%}Commonly co-occurring
+  {%- else -%}Related
+  {%- endif -%}
+{%- endmacro %}
+
+{% if items | length == 0 %}
+  <p class="muted">No findings met full diagnostic criteria.</p>
+{% else %}
+  {% for f in items %}
+    <div class="finding-card triggered">
+      <div class="finding-header">
+        {{ m.finding_tooltip(
+          f.name, f.finding_code, 'Triggered — all criteria met', 'tt-ok',
+          f.criteria,
+          f.assessment_code, f.icd10 if show_icd10 else None, f.dsm5tr_disorder_name
+        ) }}
+        <span class="pill pill-met">TRIGGERED</span>
+        <span class="finding-code code-mono">{{ f.finding_code }}</span>
+        {% if show_icd10 and f.icd10 %}<span class="pill">ICD-10: {{ f.icd10 }}</span>{% endif %}
+        {% if f.assessment_code %}<span class="pill">Assessment: {{ f.assessment_code }}</span>{% endif %}
+      </div>
+      {% if f.dsm5tr_disorder_name %}
+        <div class="small muted">DSM-5-TR: {{ f.dsm5tr_disorder_name }}</div>
+      {% endif %}
+
+      {% if m.has_any_core(f.criteria) == 'true' %}
+        <p class="small muted"><em>*</em> indicates core symptom in the structured criteria map.</p>
+      {% endif %}
+
+      {% for c in f.criteria %}
+        {{ m.criterion_block(c) }}
+      {% endfor %}
+
+      <div class="finding-triggered-banner">FINDING TRIGGERED</div>
+
+      {% set rels = f.get('relationships') or [] %}
+      {% if rels | length %}
+        {% set groups = {} %}
+        {% for r in rels %}
+          {% set title = rel_label(r.get('relationship_type_code')) %}
+          {% if title not in groups %}
+            {% set _ = groups.update({title: []}) %}
+          {% endif %}
+          {% set _ = groups[title].append(r) %}
+        {% endfor %}
+        {% for title, rlist in groups.items() %}
+          <div class="related-box">
+            <div class="related-title">{{ title }}</div>
+            <ul class="related-list">
+              {% for r in rlist %}
+                <li>
+                  <strong>{{ r.get('target_name') or r.get('target_finding_code') }}</strong>
+                  {% if r.get('descriptor') %}
+                    <div class="descriptor">{{ r.get('descriptor') }}</div>
+                  {% endif %}
+                </li>
+              {% endfor %}
+            </ul>
+          </div>
+        {% endfor %}
+      {% endif %}
+
+      <p class="footer-disclaimer">
+        This is a structured assessment output. Final clinical determination requires
+        judgment by a licensed provider.
+      </p>
+    </div>
+  {% endfor %}
+{% endif %}

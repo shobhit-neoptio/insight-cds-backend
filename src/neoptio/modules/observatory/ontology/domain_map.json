@@ -1,0 +1,21 @@
+{
+  "mood": "depressive",
+  "energy": "depressive",
+  "sleep": "sleep_wake",
+  "appetite": "eating_disorders",
+  "cognition": "depressive",
+  "self_concept": "depressive",
+  "safety": "safety_risk",
+  "anxiety": "anxiety",
+  "panic": "anxiety",
+  "fear_avoidance": "anxiety",
+  "trauma": "trauma_related",
+  "psychosis": "psychosis",
+  "mania": "bipolar_mania",
+  "ocd": "ocd_related",
+  "dissociation": "dissociative",
+  "substance": "substance_related",
+  "function": null,
+  "course": null,
+  "differential": null
+}

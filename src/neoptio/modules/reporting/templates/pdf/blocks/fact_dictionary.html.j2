@@ -1,0 +1,22 @@
+{% if entry.block.items %}
+  <table>
+    <thead>
+      <tr>
+        <th style="width: 35%;">Fact</th>
+        <th>Value</th>
+        <th style="width: 20%;">Source</th>
+      </tr>
+    </thead>
+    <tbody>
+      {% for fact in entry.block.items %}
+        <tr>
+          <td>{{ fact.label }}</td>
+          <td>{{ fact.value or '—' }}</td>
+          <td class="muted small">{{ fact.source or '—' }}</td>
+        </tr>
+      {% endfor %}
+    </tbody>
+  </table>
+{% else %}
+  <p class="muted small">No structured facts captured for this assessment.</p>
+{% endif %}

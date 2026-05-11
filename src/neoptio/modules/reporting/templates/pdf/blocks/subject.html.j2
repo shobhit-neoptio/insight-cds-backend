@@ -1,0 +1,30 @@
+{% set d = entry.block.data %}
+<div class="kv-grid">
+  <div class="k">Patient ID</div>
+  <div class="v"><span class="code-mono">{{ d.patient_id }}</span> &nbsp;<span class="muted">({{ d.initials }})</span></div>
+
+  {% if d.demographics.age_years is not none %}
+    <div class="k">Age</div>
+    <div class="v">{{ d.demographics.age_years }} yrs</div>
+  {% endif %}
+  {% if d.demographics.sex %}
+    <div class="k">Sex</div>
+    <div class="v">{{ d.demographics.sex }}</div>
+  {% endif %}
+  {% if d.demographics.gender_identity %}
+    <div class="k">Gender identity</div>
+    <div class="v">{{ d.demographics.gender_identity }}</div>
+  {% endif %}
+  {% if d.demographics.language_preference %}
+    <div class="k">Language</div>
+    <div class="v">{{ d.demographics.language_preference }}</div>
+  {% endif %}
+  {% if d.episode %}
+    <div class="k">Episode</div>
+    <div class="v">{{ d.episode.title or d.episode.code or d.episode.id }}</div>
+  {% endif %}
+  <div class="k">Task</div>
+  <div class="v">{{ d.task.title or d.task.code or d.task.id }}</div>
+  <div class="k">Issued</div>
+  <div class="v">{{ fmt_dt(d.issued_at) }}</div>
+</div>

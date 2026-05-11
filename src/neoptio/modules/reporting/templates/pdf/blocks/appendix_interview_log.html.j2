@@ -1,0 +1,38 @@
+{% set cfg = entry.config or {} %}
+{% set hide_empty = cfg.get('hide_empty_narrative_rows', False) %}
+{% if entry.block['groups']|length == 0 %}
+  <p class="muted">No interview log captured.</p>
+{% else %}
+  {% for g in entry.block['groups'] %}
+    <h3>{{ g.assessment_name or g.assessment_code }} <span class="muted code-mono small">({{ g.assessment_code }})</span></h3>
+    <table>
+      <thead>
+        <tr>
+          <th style="width: 3em;">#</th>
+          <th>Question</th>
+          <th>Answer</th>
+          <th style="width: 4em; text-align: right;">Score</th>
+          <th>Narrative</th>
+        </tr>
+      </thead>
+      <tbody>
+        {% for r in g['rows'] | sort(attribute='sequence') %}
+          {% if not hide_empty or r.narrative %}
+            <tr>
+              <td>{{ r.sequence }}</td>
+              <td>
+                <div class="small">{{ r.question or '—' }}</div>
+                <div class="muted small code-mono">{{ r.node_id }}</div>
+              </td>
+              <td class="small">{{ r.answer or '—' }}</td>
+              <td class="small" style="text-align: right;">
+                {% if r.score is not none %}{{ r.score }}{% else %}—{% endif %}
+              </td>
+              <td class="small">{% if r.narrative %}&ldquo;{{ r.narrative }}&rdquo;{% else %}—{% endif %}</td>
+            </tr>
+          {% endif %}
+        {% endfor %}
+      </tbody>
+    </table>
+  {% endfor %}
+{% endif %}

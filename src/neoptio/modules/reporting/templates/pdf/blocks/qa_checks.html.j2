@@ -1,0 +1,11 @@
+{% set d = entry.block.data %}
+<h3>Coherence</h3>
+<pre class="small">{{ d.coherence | tojson(indent=2) }}</pre>
+<h3>Completeness</h3>
+<pre class="small">{{ d.completeness | tojson(indent=2) }}</pre>
+<h3>Spec compliance</h3>
+<pre class="small">{{ d.spec_compliance | tojson(indent=2) }}</pre>
+{% if d.exit_conditions %}
+  <h3>Exit conditions</h3>
+  <pre class="small">{{ d.exit_conditions | tojson(indent=2) }}</pre>
+{% endif %}

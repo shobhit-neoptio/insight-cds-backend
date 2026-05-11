@@ -1,0 +1,91 @@
+{% import 'pdf/blocks/_criterion_macros.html.j2' as m %}
+{% set items = entry.block.get('items') or [] %}
+
+{% set VERDICT_LABEL = {
+  'not_met': 'Criteria Not Met',
+  'partial': 'Partial — Review',
+  'screened': 'Screened',
+  'insufficient_info': 'Insufficient Info',
+  'rule_out': 'Ruled Out',
+} %}
+{% set VERDICT_CARD = {
+  'not_met': 'not-triggered',
+  'partial': 'partial',
+  'screened': 'screened',
+  'insufficient_info': 'screened',
+  'rule_out': 'rule-out',
+} %}
+{% set VERDICT_BADGE = {
+  'not_met': 'pill-unmet',
+  'partial': 'pill-severity-low',
+  'screened': 'pill',
+  'insufficient_info': 'pill-unmet',
+  'rule_out': 'pill-severity-medium',
+} %}
+{% set VERDICT_BANNER_CLASS = {
+  'not_met': 'finding-not-triggered-banner',
+  'partial': 'finding-partial-banner',
+  'screened': 'finding-screened-banner',
+  'insufficient_info': 'finding-screened-banner',
+  'rule_out': 'finding-rule-out-banner',
+} %}
+{% set VERDICT_BANNER_TEXT = {
+  'not_met': 'FINDING NOT TRIGGERED',
+  'partial': 'PARTIAL — BELOW THRESHOLD',
+  'screened': 'SCREENED ONLY',
+  'insufficient_info': 'INSUFFICIENT INFORMATION',
+  'rule_out': 'RULE-OUT APPLIED',
+} %}
+{% set VERDICT_NOTE = {
+  'not_met': 'Clinical impression was not generated under structured threshold evaluation.',
+  'partial': 'Partial criteria met. Not triggered under structured threshold. Clinician may wish to probe unmet criteria in follow-up.',
+  'screened': 'Screened only; structured evaluation not completed.',
+  'insufficient_info': 'Insufficient information to evaluate structured criteria.',
+  'rule_out': 'Ruled out by exclusion criterion.',
+} %}
+
+{% if items | length == 0 %}
+  <p class="muted">No additional pathways reviewed.</p>
+{% else %}
+  {% for p in items %}
+    {% set v = p.get('verdict') %}
+    {% set criteria = p.get('criteria') or [] %}
+    {% set met_n = 0 %}
+    {% set ns = namespace(met=0) %}
+    {% for c in criteria %}{% if c.get('met') %}{% set ns.met = ns.met + 1 %}{% endif %}{% endfor %}
+    <div class="finding-card {{ VERDICT_CARD.get(v, 'not-triggered') }}">
+      <div class="finding-header">
+        {%- set v_class = 'tt-ok' if v == 'partial' or v == 'screened' else 'tt-bad' -%}
+        {{ m.finding_tooltip(
+          p.name, p.finding_code, VERDICT_LABEL.get(v, v), v_class,
+          criteria,
+          p.assessment_code, p.icd10, None
+        ) }}
+        <span class="pill {{ VERDICT_BADGE.get(v, 'pill-unmet') }}">{{ VERDICT_LABEL.get(v, v) }}</span>
+        {% if p.finding_code %}<span class="finding-code code-mono">{{ p.finding_code }}</span>{% endif %}
+        {% if p.icd10 %}<span class="pill">ICD-10: {{ p.icd10 }}</span>{% endif %}
+        {% if p.assessment_code %}<span class="pill">Assessment: {{ p.assessment_code }}</span>{% endif %}
+      </div>
+
+      {% if m.has_any_core(criteria) == 'true' %}
+        <p class="small muted"><em>*</em> indicates core symptom in the structured criteria map.</p>
+      {% endif %}
+
+      {% for c in criteria %}
+        {{ m.criterion_block(c) }}
+      {% endfor %}
+
+      <div class="{{ VERDICT_BANNER_CLASS.get(v, 'finding-not-triggered-banner') }}">
+        {{ VERDICT_BANNER_TEXT.get(v, 'NOT TRIGGERED') }}
+        <span class="banner-sub small">{{ ns.met }}/{{ criteria | length }} criteria met</span>
+      </div>
+
+      <p class="small muted" style="margin-top: 4px;">{{ VERDICT_NOTE.get(v, '') }}</p>
+
+      <p class="footer-disclaimer">
+        This is a structured assessment output. Final clinical determination requires
+        judgment by a licensed provider.
+      </p>
+    </div>
+  {% endfor %}
+{% endif %}

@@ -1,0 +1,9 @@
+{% set d = entry.block.data %}
+{% if d.html %}
+  <div>{{ d.html | safe }}</div>
+{% else %}
+  <p class="muted small">
+    This summary reflects criteria reviewed under structured threshold
+    evaluation. Use professional judgement for interpretation and next steps.
+  </p>
+{% endif %}

@@ -1,0 +1,26 @@
+{% if entry.block['algorithms']|length == 0 %}
+  <p class="muted">No reasoning trace entries.</p>
+{% else %}
+  <table>
+    <thead>
+      <tr><th>Algorithm</th><th>Assessment</th><th>Finding</th><th>Event</th><th>Result</th></tr>
+    </thead>
+    <tbody>
+      {% for e in entry.block['algorithms'] %}
+        <tr>
+          <td class="code-mono small">{{ e.algorithm_id }}</td>
+          <td class="code-mono small">{{ e.assessment_code or '—' }}</td>
+          <td class="code-mono small">{{ e.finding_code or '—' }}</td>
+          <td class="small">{{ e.event }}</td>
+          <td>
+            {% if e.result %}
+              <span class="pill pill-met">true</span>
+            {% else %}
+              <span class="pill pill-unmet">false</span>
+            {% endif %}
+          </td>
+        </tr>
+      {% endfor %}
+    </tbody>
+  </table>
+{% endif %}

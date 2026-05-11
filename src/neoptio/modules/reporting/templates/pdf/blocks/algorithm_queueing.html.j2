@@ -1,0 +1,24 @@
+{% if entry.block.items %}
+<table>
+  <thead>
+    <tr>
+      <th style="width: 6%;">#</th>
+      <th>Algorithm</th>
+      <th style="width: 18%;">Module</th>
+      <th style="width: 22%;">Triggered by</th>
+    </tr>
+  </thead>
+  <tbody>
+    {% for q in entry.block.items %}
+      <tr>
+        <td>{{ q.order }}</td>
+        <td><span class="code-mono">{{ q.algorithm_id }}</span></td>
+        <td>{{ q.assessment_code or '—' }}</td>
+        <td>{{ q.triggered_by or '—' }}</td>
+      </tr>
+    {% endfor %}
+  </tbody>
+</table>
+{% else %}
+<p class="muted small">No algorithm queueing telemetry recorded for this run.</p>
+{% endif %}

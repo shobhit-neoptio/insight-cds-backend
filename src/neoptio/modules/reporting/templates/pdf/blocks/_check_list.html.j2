@@ -1,0 +1,36 @@
+{# Shared QA-style check-list macro. Use as
+     {% from 'pdf/blocks/_check_list.html.j2' import render_checks %}
+     {{ render_checks(items, empty_msg='…') }}
+#}
+{% macro render_checks(items, empty_msg='No checks recorded.') -%}
+{% if items %}
+<table>
+  <thead>
+    <tr>
+      <th style="width: 38%;">Check</th>
+      <th style="width: 12%;">Status</th>
+      <th>Detail</th>
+    </tr>
+  </thead>
+  <tbody>
+  {% for c in items %}
+    <tr>
+      <td>{{ c.label }}</td>
+      <td>
+        {% if c.passed %}
+          <span class="pill pill-met">Pass</span>
+        {% elif c.severity == 'error' %}
+          <span class="pill pill-severity-high">Fail</span>
+        {% else %}
+          <span class="pill pill-severity-medium">Warn</span>
+        {% endif %}
+      </td>
+      <td>{{ c.detail or '—' }}</td>
+    </tr>
+  {% endfor %}
+  </tbody>
+</table>
+{% else %}
+<p class="muted small">{{ empty_msg }}</p>
+{% endif %}
+{%- endmacro %}

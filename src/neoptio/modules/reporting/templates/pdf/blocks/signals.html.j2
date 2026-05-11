@@ -1,0 +1,23 @@
+{% set grouped = {} %}
+{% for s in entry.block['items'] %}
+  {% if grouped.update({s.domain: grouped.get(s.domain, []) + [s]}) %}{% endif %}
+{% endfor %}
+{% if grouped|length == 0 %}
+  <p class="muted">No signals detected.</p>
+{% else %}
+  {% for domain, items in grouped.items() %}
+    <h3>{{ domain | capitalize }}</h3>
+    <ul class="small">
+      {% for s in items %}
+        <li>
+          <strong>{{ s.label }}</strong>
+          <span class="code-mono muted">({{ s.code }})</span>
+          {% if s.finding_codes|length %}
+            &nbsp;—
+            {% for fc in s.finding_codes %}<span class="pill">{{ fc }}</span>{% endfor %}
+          {% endif %}
+        </li>
+      {% endfor %}
+    </ul>
+  {% endfor %}
+{% endif %}

@@ -1,0 +1,19 @@
+{% set d = entry.block.data %}
+<div class="kv-grid">
+  <div class="k">Integrity hash</div>
+  <div class="v integrity-hash">{{ d.integrity_hash }}</div>
+  <div class="k">Run fingerprint</div>
+  <div class="v code-mono">{{ d.run_fingerprint }}</div>
+  <div class="k">Clinical model</div>
+  <div class="v code-mono">{{ d.model_version_id }}</div>
+  <div class="k">Ontology</div>
+  <div class="v">{{ d.ontology_version }}</div>
+  <div class="k">Snapshot schema</div>
+  <div class="v">v{{ d.schema_version }}</div>
+  <div class="k">Generated</div>
+  <div class="v">{{ fmt_dt(d.snapshot_generated_at) }}</div>
+  {% if d.template_version_id %}
+    <div class="k">Template version</div>
+    <div class="v code-mono">{{ d.template_version_id }}</div>
+  {% endif %}
+</div>

@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="{{ template.locale or 'en-US' }}">
+<head>
+  <meta charset="utf-8" />
+  <title>{{ template.text_overrides.header_text or 'Clinical Assessment Report' }}</title>
+  <style>
+    @page {
+      size: {{ pdf_profile.page_size }};
+      margin: {{ pdf_profile.margin_mm }}mm;
+      @top-center {
+        content: "{{ template.text_overrides.header_text or 'Clinical Assessment Report' }}";
+        font-size: 9pt;
+        color: #666;
+      }
+      @bottom-left {
+        content: "{{ template.text_overrides.footer_text or '' }}";
+        font-size: 8pt;
+        color: #666;
+      }
+      @bottom-right {
+        content: "Page " counter(page) " of " counter(pages);
+        font-size: 8pt;
+        color: #666;
+      }
+    }
+    :root {
+      --primary: {{ theme.primary_color or '#0A3D62' }};
+      --accent: {{ theme.accent_color or '#1e88e5' }};
+      --text: #222;
+      --muted: #666;
+      --border: #dcdcdc;
+      --panel: #fafafa;
+      --danger: #c62828;
+      --warn: #f9a825;
+    }
+    * { box-sizing: border-box; }
+    html, body {
+      margin: 0;
+      padding: 0;
+      font-family: {{ theme.font_family or 'Inter' }}, 'Helvetica Neue', Helvetica, Arial, sans-serif;
+      font-size: 10pt;
+      color: var(--text);
+      line-height: 1.45;
+    }
+    h1, h2, h3, h4 { color: var(--primary); margin: 0 0 0.4em; }
+    h1 { font-size: 18pt; }
+    h2 { font-size: 13pt; border-bottom: 2px solid var(--primary); padding-bottom: 4px; margin-top: 18px; }
+    h3 { font-size: 11pt; margin-top: 10px; }
+    p { margin: 0 0 0.5em; }
+    ul, ol { margin: 0 0 0.5em 1.2em; padding: 0; }
+    table { width: 100%; border-collapse: collapse; font-size: 9pt; margin: 6px 0 10px; }
+    th, td { border: 1px solid var(--border); padding: 4px 6px; text-align: left; vertical-align: top; }
+    th { background: var(--panel); color: var(--primary); font-weight: 600; }
+    .report-header { display: flex; align-items: center; gap: 12px; border-bottom: 3px solid var(--primary); padding-bottom: 8px; margin-bottom: 14px; }
+    .report-header img.logo { height: 36px; }
+    .report-title { font-size: 16pt; font-weight: 700; color: var(--primary); }
+    .block { page-break-inside: avoid; margin-bottom: 12px; }
+    .block-heuristic-badge { display: inline-block; font-size: 8pt; background: var(--warn); color: #222; padding: 1px 6px; border-radius: 8px; margin-left: 8px; vertical-align: middle; }
+    .kv-grid { display: grid; grid-template-columns: 160px 1fr; gap: 4px 10px; }
+    .kv-grid .k { color: var(--muted); font-size: 9pt; }
+    .kv-grid .v { font-size: 9.5pt; }
+    .pill { display: inline-block; font-size: 8.5pt; padding: 1px 6px; border-radius: 10px; background: var(--panel); border: 1px solid var(--border); margin-right: 4px; }
+    .pill-met { background: #e8f5e9; border-color: #a5d6a7; color: #1b5e20; }
+    .pill-unmet { background: #fafafa; border-color: var(--border); color: var(--muted); }
+    .pill-severity-low { background: #fff8e1; border-color: #ffe082; color: #8d6e00; }
+    .pill-severity-medium { background: #ffe0b2; border-color: #ffb74d; color: #e65100; }
+    .pill-severity-high { background: #ffcdd2; border-color: #ef5350; color: #b71c1c; }
+    .pill-severity-critical { background: #c62828; border-color: #b71c1c; color: #fff; }
+    .disclaimer { background: var(--panel); border-left: 3px solid var(--primary); padding: 8px 10px; margin-top: 16px; font-size: 9pt; color: var(--muted); }
+    .integrity-hash { font-family: 'Fira Code', 'SF Mono', ui-monospace, monospace; font-size: 8pt; color: var(--muted); word-break: break-all; }
+    .muted { color: var(--muted); }
+    .small { font-size: 8.5pt; }
+    .mt-8 { margin-top: 8px; }
+    .narrative { font-style: italic; color: #444; border-left: 2px solid var(--border); padding-left: 8px; margin: 4px 0 6px; }
+    .criterion { page-break-inside: avoid; margin: 6px 0 8px; padding: 6px 8px; border: 1px solid var(--border); border-radius: 4px; background: #fff; }
+    .criterion-header { display: flex; gap: 8px; align-items: baseline; }
+    .criterion-label { font-weight: 700; color: var(--primary); }
+    .finding-card { border: 1px solid var(--border); border-radius: 4px; padding: 8px 10px; margin-bottom: 10px; page-break-inside: avoid; }
+    .finding-card.triggered { border-left: 3px solid #059669; }
+    .finding-card.not-triggered { border-left: 3px solid #6b7280; }
+    .finding-card.partial { border-left: 3px solid #d97706; }
+    .finding-card.rule-out { border-left: 3px solid #dc2626; }
+    .finding-card.screened { border-left: 3px solid #2563eb; }
+    .finding-header { display: flex; align-items: baseline; gap: 8px; flex-wrap: wrap; }
+    .finding-name { font-weight: 700; font-size: 11pt; color: var(--primary); }
+    .finding-code { color: var(--muted); font-size: 9pt; }
+    .code-mono { font-family: 'Fira Code', 'SF Mono', ui-monospace, monospace; font-size: 8.5pt; }
+
+    /* Simulation-system parity primitives (criterion-block + sparkline + banners) */
+    .criterion-block { page-break-inside: avoid; margin: 6px 0 8px; padding-left: 8px; border-left: 2px solid #94a3b8; }
+    .criterion-block.criterion-met { border-left-color: #059669; }
+    .criterion-block.criterion-unmet { border-left-color: #dc2626; }
+    .criterion-title-row { display: flex; align-items: center; flex-wrap: wrap; gap: 6px; font-weight: 600; color: #2c5282; font-size: 9.5pt; margin-bottom: 3px; }
+    .criterion-status.ok { color: #059669; font-weight: 700; }
+    .criterion-status.bad { color: #dc2626; font-weight: 700; }
+    .criterion-heading { flex: 1; min-width: 140px; }
+    .criterion-result { font-size: 8.5pt; font-weight: 600; margin: 3px 0 0; }
+    .criterion-result.ok { color: #059669; }
+    .criterion-result.bad { color: #dc2626; }
+    .symptom-table { width: 100%; border-collapse: collapse; font-size: 8.5pt; margin: 3px 0 6px; }
+    .symptom-table th { background: var(--panel); color: var(--primary); font-weight: 600; text-align: left; padding: 3px 5px; border: 1px solid var(--border); }
+    .symptom-table td { padding: 3px 5px; border: 1px solid var(--border); vertical-align: top; }
+    .symptom-table .symptom-cell { font-weight: 500; }
+    .symptom-table .desc-cell { color: #4b5563; }
+    .symptom-table .q-anchor { color: #4f46e5; text-decoration: none; }
+    .symptom-table .row-met { background: rgba(16, 185, 129, 0.06); }
+    .symptom-table .row-unmet { background: rgba(239, 68, 68, 0.04); }
+    .met-indicator { font-weight: 700; }
+    .met-indicator.met-yes { color: #059669; }
+    .met-indicator.met-no { color: #dc2626; }
+    .core-star { color: #64748b; font-style: normal; }
+
+    .sparkline { display: inline-flex; align-items: center; gap: 4px; font-size: 8.5pt; }
+    .sparkline-bar { position: relative; display: inline-block; width: 60px; height: 8px; background: #e5e7eb; border-radius: 2px; overflow: hidden; vertical-align: middle; }
+    .sparkline-fill { position: absolute; top: 0; left: 0; bottom: 0; background: #94a3b8; }
+    .sparkline-fill.threshold-met { background: #059669; }
+    .sparkline-fill.threshold-partial { background: #d97706; }
+    .sparkline-fill.threshold-low { background: #dc2626; }
+    .sparkline-label { font-weight: 600; }
+    .sparkline-threshold { color: var(--muted); }
+
+    .finding-triggered-banner,
+    .finding-not-triggered-banner,
+    .finding-partial-banner,
+    .finding-screened-banner,
+    .finding-rule-out-banner {
+      margin-top: 6px;
+      padding: 4px 8px;
+      font-weight: 700;
+      font-size: 9pt;
+      border-left-width: 3px;
+      border-left-style: solid;
+    }
+    .finding-triggered-banner     { background: rgba(16, 185, 129, 0.12); color: #047857; border-left-color: #10b981; }
+    .finding-not-triggered-banner { background: rgba(107, 114, 128, 0.12); color: #374151; border-left-color: #6b7280; }
+    .finding-partial-banner       { background: rgba(217, 119, 6, 0.12);  color: #92400e; border-left-color: #d97706; }
+    .finding-screened-banner      { background: rgba(37, 99, 235, 0.1);   color: #1e3a8a; border-left-color: #2563eb; }
+    .finding-rule-out-banner      { background: rgba(239, 68, 68, 0.1);   color: #991b1b; border-left-color: #dc2626; }
+    .banner-sub { font-weight: 500; opacity: 0.85; margin-left: 8px; }
+
+    .related-box { margin-top: 8px; padding: 6px 8px; background: var(--panel); border-left: 3px solid #94a3b8; }
+    .related-title { font-weight: 700; font-size: 8.5pt; color: #475569; border-bottom: 1px solid var(--border); padding-bottom: 2px; margin-bottom: 3px; }
+    .related-list { margin: 0; padding-left: 18px; font-size: 8.5pt; color: #374151; }
+    .related-list .descriptor { margin: 2px 0 0; font-style: italic; color: var(--muted); }
+
+    .footer-disclaimer { margin: 8px 0 0; font-style: italic; font-size: 8pt; color: var(--muted); }
+
+    /* Hover tooltips — pure CSS, no JS, mirror of the in-app RichTooltip.
+       Active in the HTML download channel only; the @media print rule below
+       suppresses them when the document is printed (or rendered to PDF). */
+    .tt { position: relative; display: inline-block; cursor: help; }
+    .tt-trigger {
+      border-bottom: 1px dotted #94a3b8;
+      text-decoration: none;
+      color: inherit;
+    }
+    .tt-bubble {
+      visibility: hidden;
+      opacity: 0;
+      position: absolute;
+      z-index: 9999;
+      bottom: calc(100% + 8px);
+      left: 50%;
+      transform: translateX(-50%);
+      width: max-content;
+      max-width: 360px;
+      background: #1f2937;
+      color: #f9fafb;
+      padding: 8px 10px;
+      border-radius: 6px;
+      font-size: 9.5pt;
+      line-height: 1.45;
+      font-weight: 400;
+      letter-spacing: normal;
+      text-align: left;
+      text-transform: none;
+      box-shadow: 0 6px 24px rgba(0, 0, 0, 0.18);
+      pointer-events: none;
+      white-space: normal;
+      overflow-wrap: anywhere;
+      transition: opacity 90ms ease-out;
+    }
+    .tt-bubble::after {
+      content: '';
+      position: absolute;
+      top: 100%;
+      left: 50%;
+      transform: translateX(-50%);
+      border-left: 6px solid transparent;
+      border-right: 6px solid transparent;
+      border-top: 6px solid #1f2937;
+    }
+    .tt:hover .tt-bubble,
+    .tt:focus-within .tt-bubble { visibility: visible; opacity: 1; }
+    .tt-bubble strong { color: #fff; }
+    .tt-bubble em { font-style: normal; color: #9ca3af; }
+    .tt-bubble code {
+      background: rgba(255, 255, 255, 0.08);
+      padding: 0 4px;
+      border-radius: 3px;
+      font-size: 8.5pt;
+    }
+    .tt-bubble dl {
+      margin: 4px 0 0;
+      display: grid;
+      grid-template-columns: max-content 1fr;
+      column-gap: 8px;
+      row-gap: 2px;
+    }
+    .tt-bubble dt {
+      color: #9ca3af;
+      font-weight: 500;
+      font-size: 8pt;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+    .tt-bubble dd { margin: 0; }
+    .tt-bubble dl.tt-criteria { row-gap: 4px; }
+    .tt-bubble dl.tt-criteria dt {
+      text-transform: none;
+      letter-spacing: 0;
+      font-size: 9pt;
+      color: #f9fafb;
+      font-weight: 600;
+      font-variant-numeric: tabular-nums;
+    }
+    .tt-bubble dl.tt-criteria dt.tt-ok { color: #34d399; }
+    .tt-bubble dl.tt-criteria dt.tt-bad { color: #f87171; }
+    .tt-bubble .tt-section {
+      margin: 8px 0 4px;
+      padding-top: 6px;
+      border-top: 1px solid rgba(255, 255, 255, 0.12);
+      font-size: 8pt;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: #9ca3af;
+    }
+    .tt-bubble .tt-ok { color: #34d399; }
+    .tt-bubble .tt-bad { color: #f87171; }
+    /* Variant: open below the trigger when the trigger is at the top of the
+       viewport (e.g. a finding header inside the first card). Authors opt in
+       by adding `tt--below` to the host. */
+    .tt--below .tt-bubble { bottom: auto; top: calc(100% + 8px); }
+    .tt--below .tt-bubble::after { top: auto; bottom: 100%; border-top: none; border-bottom: 6px solid #1f2937; }
+    /* Inside <td> the relative-positioned host can collapse otherwise. */
+    td .tt { display: inline-block; }
+    @media print { .tt-bubble { display: none !important; } }
+  </style>
+</head>
+<body>
+  <div class="report-header">
+    {% if theme.logo_url %}
+      <img class="logo" src="{{ theme.logo_url }}" alt="Logo" />
+    {% endif %}
+    <div class="report-title">
+      {{ template.text_overrides.header_text or 'Clinical Assessment Report' }}
+    </div>
+  </div>
+
+  {% for entry in ordered_blocks %}
+    <section class="block block--{{ entry.id }}">
+      <h2>
+        {{ entry.title }}
+        {% if entry.block.spec_driven is sameas false %}
+          <span class="block-heuristic-badge" title="Heuristic content">heuristic</span>
+        {% endif %}
+      </h2>
+      {% include 'pdf/blocks/' ~ entry.id ~ '.html.j2' ignore missing %}
+    </section>
+  {% endfor %}
+
+  {% if template.text_overrides.disclaimer_html %}
+    <div class="disclaimer">{{ template.text_overrides.disclaimer_html | safe }}</div>
+  {% endif %}
+
+  <div class="small muted mt-8" style="border-top: 1px solid var(--border); padding-top: 6px;">
+    <div>Integrity hash: <span class="integrity-hash">{{ integrity_hash }}</span></div>
+    {% if template_version_id %}<div>Template version: <span class="code-mono">{{ template_version_id }}</span></div>{% endif %}
+    <div>Schema version: {{ snapshot.report_schema_version }}</div>
+  </div>
+</body>
+</html>

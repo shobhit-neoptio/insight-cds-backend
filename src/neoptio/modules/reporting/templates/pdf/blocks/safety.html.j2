@@ -1,0 +1,30 @@
+{% set cfg = entry.config or {} %}
+{% set order = {'low':0,'medium':1,'high':2,'critical':3} %}
+{% set min_sev = cfg.get('hide_below_severity', 'low') %}
+{% set min_rank = order.get(min_sev, 0) %}
+{% set items = entry.block['items'] | selectattr('severity') | list %}
+{% set filtered = [] %}
+{% for s in items %}
+  {% if order.get(s.severity, 0) >= min_rank %}
+    {% set _ = filtered.append(s) %}
+  {% endif %}
+{% endfor %}
+{% if filtered|length == 0 %}
+  <p class="muted">No safety flags at or above severity &ldquo;{{ min_sev }}&rdquo;.</p>
+{% else %}
+  <table>
+    <thead>
+      <tr><th>Severity</th><th>Flag</th><th>Code</th><th>Source nodes</th></tr>
+    </thead>
+    <tbody>
+      {% for s in filtered %}
+        <tr>
+          <td><span class="pill pill-severity-{{ s.severity }}">{{ s.severity }}</span></td>
+          <td>{{ s.label }}</td>
+          <td class="code-mono">{{ s.code }}</td>
+          <td class="code-mono small">{{ s.node_ids | join(', ') if s.node_ids else '—' }}</td>
+        </tr>
+      {% endfor %}
+    </tbody>
+  </table>
+{% endif %}

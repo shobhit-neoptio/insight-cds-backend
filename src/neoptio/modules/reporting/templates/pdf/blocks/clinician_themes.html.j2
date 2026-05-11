@@ -1,0 +1,15 @@
+{% if entry.block.items %}
+  <ul>
+    {% for theme in entry.block.items %}
+      <li>
+        <strong>{{ theme.label }}</strong>
+        {% if theme.description %}— {{ theme.description }}{% endif %}
+        {% if theme.finding_codes %}
+          <span class="muted small">({{ theme.finding_codes | join(', ') }})</span>
+        {% endif %}
+      </li>
+    {% endfor %}
+  </ul>
+{% else %}
+  <p class="muted small">No themes identified for this assessment.</p>
+{% endif %}

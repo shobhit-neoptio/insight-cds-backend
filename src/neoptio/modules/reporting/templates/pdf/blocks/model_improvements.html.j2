@@ -1,0 +1,13 @@
+{% if entry.block.items %}
+<ul>
+  {% for r in entry.block.items %}
+    <li>
+      <strong>{{ r.title }}</strong>
+      <span class="pill pill-severity-{{ r.severity }}">{{ r.severity }}</span>
+      {% if r.rationale %}<div class="muted small">{{ r.rationale }}</div>{% endif %}
+    </li>
+  {% endfor %}
+</ul>
+{% else %}
+<p class="muted small">No model-improvement recommendations were emitted for this run.</p>
+{% endif %}

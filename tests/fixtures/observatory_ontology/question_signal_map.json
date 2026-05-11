@@ -1,0 +1,576 @@
+{
+  "model_id": "MASTER_DSM_17CAT_FINAL",
+  "version": "1.1",
+  "mappings": [
+    {
+      "question_id": "L3_DD_MDD_Q001",
+      "signal_code": "SIG_MOOD_DEPRESSED",
+      "expected_for_present": "Yes"
+    },
+    {
+      "question_id": "L3_DD_MDD_Q002",
+      "signal_code": "SIG_ANHEDONIA",
+      "expected_for_present": "Yes"
+    },
+    {
+      "question_id": "L3_DD_MDD_Q003",
+      "signal_code": "SIG_APPETITE_WEIGHT_CHANGE",
+      "expected_for_present": "Yes"
+    },
+    {
+      "question_id": "L3_DD_MDD_Q004",
+      "signal_code": "SIG_SLEEP_DISTURBANCE",
+      "expected_for_present": "Yes"
+    },
+    {
+      "question_id": "L3_DD_MDD_Q005",
+      "signal_code": "SIG_PSYCHOMOTOR_CHANGE",
+      "expected_for_present": "Yes"
+    },
+    {
+      "question_id": "L3_DD_MDD_Q006",
+      "signal_code": "SIG_ENERGY_FATIGUE",
+      "expected_for_present": "Yes"
+    },
+    {
+      "question_id": "L3_DD_MDD_Q007",
+      "signal_code": "SIG_SELF_WORTHLESSNESS",
+      "expected_for_present": "Yes"
+    },
+    {
+      "question_id": "L3_DD_MDD_Q008",
+      "signal_code": "SIG_COGNITION_CONCENTRATION",
+      "expected_for_present": "Yes"
+    },
+    {
+      "question_id": "L3_DD_MDD_Q009",
+      "signal_code": "SIG_SAFETY_SUICIDAL_IDEATION",
+      "expected_for_present": "Yes"
+    },
+    {
+      "question_id": "L3_DD_MDD_Q016",
+      "signal_code": "SIG_FUNCTION_WORK",
+      "expected_for_present": "Yes"
+    },
+    {
+      "question_id": "L3_ANX_GAD_Q001",
+      "signal_code": "SIG_ANXIETY_EXCESSIVE_WORRY",
+      "expected_for_present": "Yes"
+    },
+    {
+      "question_id": "L3_ANX_GAD_Q005",
+      "signal_code": "SIG_ANXIETY_UNCONTROLLABLE_WORRY",
+      "expected_for_present": "Yes"
+    },
+    {
+      "question_id": "L3_ANX_GAD_Q006",
+      "signal_code": "SIG_RESTLESSNESS",
+      "expected_for_present": "Yes"
+    },
+    {
+      "question_id": "L3_ANX_GAD_Q007",
+      "signal_code": "SIG_ENERGY_FATIGUE",
+      "expected_for_present": "Yes"
+    },
+    {
+      "question_id": "L3_ANX_GAD_Q008",
+      "signal_code": "SIG_COGNITION_CONCENTRATION",
+      "expected_for_present": "Yes"
+    },
+    {
+      "question_id": "L3_ANX_GAD_Q009",
+      "signal_code": "SIG_MOOD_IRRITABLE",
+      "expected_for_present": "Yes"
+    },
+    {
+      "question_id": "L3_ANX_GAD_Q010",
+      "signal_code": "SIG_ANXIETY_MUSCLE_TENSION",
+      "expected_for_present": "Yes"
+    },
+    {
+      "question_id": "L3_ANX_GAD_Q011",
+      "signal_code": "SIG_SLEEP_DISTURBANCE",
+      "expected_for_present": "Yes"
+    },
+    {
+      "question_id": "L3_ANX_GAD_Q002",
+      "signal_code": "SIG_FUNCTION_WORK",
+      "expected_for_present": "Yes"
+    },
+    {
+      "question_id": "L3_BP_BP1_Q002",
+      "signal_code": "SIG_MOOD_ELEVATED",
+      "expected_for_present": "Yes"
+    },
+    {
+      "question_id": "L3_BP_BP2_Q002",
+      "signal_code": "SIG_MOOD_ELEVATED",
+      "expected_for_present": "Yes"
+    },
+    {
+      "question_id": "L3_BP_BP1_Q003",
+      "signal_code": "SIG_ACTIVITY_INCREASED",
+      "expected_for_present": "Yes"
+    },
+    {
+      "question_id": "L3_BP_BP2_Q003",
+      "signal_code": "SIG_ACTIVITY_INCREASED",
+      "expected_for_present": "Yes"
+    },
+    {
+      "question_id": "L3_BP_BP1_Q004",
+      "signal_code": "SIG_SLEEP_REDUCED_NEED",
+      "expected_for_present": "Yes"
+    },
+    {
+      "question_id": "L3_BP_BP1_Q005",
+      "signal_code": "SIG_MANIA_PRESSURED_SPEECH",
+      "expected_for_present": "Yes"
+    },
+    {
+      "question_id": "L3_BP_BP1_Q006",
+      "signal_code": "SIG_MANIA_FLIGHT_OF_IDEAS",
+      "expected_for_present": "Yes"
+    },
+    {
+      "question_id": "L3_BP_BP1_Q007",
+      "signal_code": "SIG_COGNITION_DISTRACTIBILITY",
+      "expected_for_present": "Yes"
+    },
+    {
+      "question_id": "L3_BP_BP1_Q008",
+      "signal_code": "SIG_MANIA_RISKY_BEHAVIOR",
+      "expected_for_present": "Yes"
+    },
+    {
+      "question_id": "L3_BD_BP1_Q011_IMPAIR",
+      "signal_code": "SIG_MANIA_EPISODE_IMPAIRMENT",
+      "expected_for_present": "Yes"
+    },
+    {
+      "question_id": "L3_BP_BP2_Q007",
+      "signal_code": "SIG_MANIA_EPISODE_IMPAIRMENT",
+      "expected_for_present": "Yes"
+    },
+    {
+      "question_id": "L3_BD_BP1_Q010_DURATION",
+      "signal_code": "SIG_MANIA_EPISODE_DURATION_MANIC",
+      "expected_for_present": "Yes"
+    },
+    {
+      "question_id": "L3_BD_BP2_Q007_DURATION",
+      "signal_code": "SIG_MANIA_EPISODE_DURATION_HYPOMANIC",
+      "expected_for_present": "Yes"
+    },
+    {
+      "question_id": "L3_BP_BP1_Q010",
+      "signal_code": "SIG_MANIA_HOSPITALIZATION",
+      "expected_for_present": "Yes"
+    },
+    {
+      "question_id": "L1_Q_SAFETY_01",
+      "signal_code": "SIG_SAFETY_SUICIDAL_IDEATION",
+      "expected_for_present": "Yes"
+    },
+    {
+      "question_id": "L1_Q_SAFETY_02",
+      "signal_code": "SIG_SAFETY_SELF_HARM",
+      "expected_for_present": "Yes"
+    },
+    {
+      "question_id": "L1_Q_SAFETY_01D",
+      "signal_code": "SIG_SAFETY_ATTEMPT_HISTORY",
+      "expected_for_present": "Yes"
+    },
+    {
+      "question_id": "L3_BP_BP1_Q009",
+      "signal_code": "SIG_MANIA_EPISODE_IMPAIRMENT",
+      "expected_for_present": "Yes"
+    },
+    {
+      "question_id": "L3_ANX_PD_Q001",
+      "signal_code": "SIG_PANIC_ATTACK",
+      "expected_for_present": "Yes"
+    },
+    {
+      "question_id": "L3_ANX_PD_Q003",
+      "signal_code": "SIG_PANIC_DIZZINESS",
+      "expected_for_present": "Yes"
+    },
+    {
+      "question_id": "L3_ANX_PD_Q006",
+      "signal_code": "SIG_PANIC_DEREALIZATION",
+      "expected_for_present": "Yes"
+    },
+    {
+      "question_id": "L3_ANX_PD_Q007",
+      "signal_code": "SIG_PANIC_FEAR_LOSING_CONTROL",
+      "expected_for_present": "Yes"
+    },
+    {
+      "question_id": "L3_ANX_PD_Q008",
+      "signal_code": "SIG_PANIC_FEAR_DYING",
+      "expected_for_present": "Yes"
+    },
+    {
+      "question_id": "L3_ANX_PD_Q009",
+      "signal_code": "SIG_PANIC_ANTICIPATORY_WORRY",
+      "expected_for_present": "Yes"
+    },
+    {
+      "question_id": "L3_ANX_PD_Q012",
+      "signal_code": "SIG_PANIC_ANTICIPATORY_WORRY",
+      "expected_for_present": "Yes"
+    },
+    {
+      "question_id": "L3_ANX_PD_Q014",
+      "signal_code": "SIG_PANIC_BEHAVIOR_CHANGE",
+      "expected_for_present": "Yes"
+    },
+    {
+      "question_id": "L3_ANX_PD_Q015",
+      "signal_code": "SIG_PANIC_PALPITATIONS",
+      "expected_for_present": "Yes"
+    },
+    {
+      "question_id": "L3_ANX_PD_Q018",
+      "signal_code": "SIG_PANIC_SHORTNESS_BREATH",
+      "expected_for_present": "Yes"
+    },
+    {
+      "question_id": "L3_ANX_PD_Q020",
+      "signal_code": "SIG_PANIC_CHEST_PAIN",
+      "expected_for_present": "Yes"
+    },
+    {
+      "question_id": "L3_ANX_PD_Q010",
+      "signal_code": "SIG_FUNCTION_CLINICALLY_SIGNIFICANT_DISTRESS",
+      "expected_for_present": "Yes"
+    },
+    {
+      "question_id": "L3_ANX_PD_Q022_IMPAIR",
+      "signal_code": "SIG_FUNCTION_CLINICALLY_SIGNIFICANT_DISTRESS",
+      "expected_for_present": "Yes"
+    },
+    {
+      "question_id": "L3_ANX_SAD_Q001",
+      "signal_code": "SIG_FEAR_SOCIAL",
+      "expected_for_present": "Yes"
+    },
+    {
+      "question_id": "L3_ANX_SAD_Q002",
+      "signal_code": "SIG_FEAR_SOCIAL",
+      "expected_for_present": "Yes"
+    },
+    {
+      "question_id": "L3_ANX_SAD_Q003",
+      "signal_code": "SIG_FEAR_SOCIAL",
+      "expected_for_present": "Yes"
+    },
+    {
+      "question_id": "L3_ANX_SAD_Q004",
+      "signal_code": "SIG_FEAR_SOCIAL_AVOIDANCE",
+      "expected_for_present": "Yes"
+    },
+    {
+      "question_id": "L3_ANX_SAD_Q005",
+      "signal_code": "SIG_FEAR_DISPROPORTIONATE",
+      "expected_for_present": "Yes"
+    },
+    {
+      "question_id": "L3_ANX_SAD_Q006",
+      "signal_code": "SIG_FEAR_DURATION_6MO",
+      "expected_for_present": "Yes"
+    },
+    {
+      "question_id": "L3_ANX_SAD_Q007",
+      "signal_code": "SIG_FUNCTION_SOCIAL",
+      "expected_for_present": "Yes"
+    },
+    {
+      "question_id": "L3_ANX_AGORA_Q001",
+      "signal_code": "SIG_FEAR_AGORAPHOBIC",
+      "expected_for_present": "Yes"
+    },
+    {
+      "question_id": "L3_ANX_AGORA_Q002",
+      "signal_code": "SIG_FEAR_AGORAPHOBIC",
+      "expected_for_present": "Yes"
+    },
+    {
+      "question_id": "L3_ANX_AGORA_Q003",
+      "signal_code": "SIG_FEAR_AGORAPHOBIC",
+      "expected_for_present": "Yes"
+    },
+    {
+      "question_id": "L3_ANX_AGORA_Q004",
+      "signal_code": "SIG_FEAR_AGORAPHOBIC_AVOIDANCE",
+      "expected_for_present": "Yes"
+    },
+    {
+      "question_id": "L3_ANX_AGORA_Q005",
+      "signal_code": "SIG_FEAR_DURATION_6MO",
+      "expected_for_present": "Yes"
+    },
+    {
+      "question_id": "L3_ANX_AGORA_Q006",
+      "signal_code": "SIG_FEAR_DISPROPORTIONATE",
+      "expected_for_present": "Yes"
+    },
+    {
+      "question_id": "L3_ANX_AGORA_Q007",
+      "signal_code": "SIG_FUNCTION_SOCIAL",
+      "expected_for_present": "Yes"
+    },
+    {
+      "question_id": "L3_ANX_AGORA_Q011_IMPAIR",
+      "signal_code": "SIG_FUNCTION_SOCIAL",
+      "expected_for_present": "Yes"
+    },
+    {
+      "question_id": "L3_ANX_SPHOB_Q001",
+      "signal_code": "SIG_FEAR_PHOBIC",
+      "expected_for_present": "Yes"
+    },
+    {
+      "question_id": "L3_ANX_SPHOB_Q002",
+      "signal_code": "SIG_FEAR_PHOBIC",
+      "expected_for_present": "Yes"
+    },
+    {
+      "question_id": "L3_ANX_SPHOB_Q003",
+      "signal_code": "SIG_FEAR_PHOBIC_AVOIDANCE",
+      "expected_for_present": "Yes"
+    },
+    {
+      "question_id": "L3_ANX_SPHOB_Q004",
+      "signal_code": "SIG_FEAR_DISPROPORTIONATE",
+      "expected_for_present": "Yes"
+    },
+    {
+      "question_id": "L3_ANX_SPHOB_Q005",
+      "signal_code": "SIG_FEAR_DURATION_6MO",
+      "expected_for_present": "Yes"
+    },
+    {
+      "question_id": "L3_ANX_SPHOB_Q006",
+      "signal_code": "SIG_FUNCTION_SOCIAL",
+      "expected_for_present": "Yes"
+    },
+    {
+      "question_id": "L3_ANX_SPHOB_Q008_DURATION",
+      "signal_code": "SIG_FEAR_DURATION_6MO",
+      "expected_for_present": "Yes"
+    },
+    {
+      "question_id": "L3_ANX_SPHOB_Q009_IMPAIR",
+      "signal_code": "SIG_FUNCTION_SOCIAL",
+      "expected_for_present": "Yes"
+    },
+    {
+      "question_id": "L3_TRAUMA_PTSD_TRAUMA",
+      "signal_code": "SIG_TRAUMA_EXPOSURE",
+      "expected_for_present": "Yes"
+    },
+    {
+      "question_id": "L3_TRAUMA_PTSD_B1",
+      "signal_code": "SIG_TRAUMA_INTRUSIVE_MEMORIES",
+      "expected_for_present": "Yes"
+    },
+    {
+      "question_id": "L3_TRAUMA_PTSD_B2",
+      "signal_code": "SIG_TRAUMA_NIGHTMARES",
+      "expected_for_present": "Yes"
+    },
+    {
+      "question_id": "L3_TRAUMA_PTSD_B3",
+      "signal_code": "SIG_TRAUMA_FLASHBACKS",
+      "expected_for_present": "Yes"
+    },
+    {
+      "question_id": "L3_TRAUMA_PTSD_B4",
+      "signal_code": "SIG_TRAUMA_INTRUSIVE_MEMORIES",
+      "expected_for_present": "Yes"
+    },
+    {
+      "question_id": "L3_TRAUMA_PTSD_B5",
+      "signal_code": "SIG_TRAUMA_HYPERAROUSAL",
+      "expected_for_present": "Yes"
+    },
+    {
+      "question_id": "L3_TRAUMA_PTSD_C1",
+      "signal_code": "SIG_TRAUMA_AVOIDANCE",
+      "expected_for_present": "Yes"
+    },
+    {
+      "question_id": "L3_TRAUMA_PTSD_C2",
+      "signal_code": "SIG_TRAUMA_AVOIDANCE",
+      "expected_for_present": "Yes"
+    },
+    {
+      "question_id": "L3_TRAUMA_PTSD_D5",
+      "signal_code": "SIG_TRAUMA_NUMBING",
+      "expected_for_present": "Yes"
+    },
+    {
+      "question_id": "L3_TRAUMA_PTSD_D6",
+      "signal_code": "SIG_TRAUMA_NUMBING",
+      "expected_for_present": "Yes"
+    },
+    {
+      "question_id": "L3_TRAUMA_PTSD_E1",
+      "signal_code": "SIG_TRAUMA_IRRITABILITY",
+      "expected_for_present": "Yes"
+    },
+    {
+      "question_id": "L3_TRAUMA_PTSD_E2",
+      "signal_code": "SIG_TRAUMA_RECKLESS_BEHAVIOR",
+      "expected_for_present": "Yes"
+    },
+    {
+      "question_id": "L3_TRAUMA_PTSD_E4",
+      "signal_code": "SIG_TRAUMA_HYPERAROUSAL",
+      "expected_for_present": "Yes"
+    },
+    {
+      "question_id": "L3_ANX_GAD_Q002",
+      "signal_code": "SIG_FUNCTION_CLINICALLY_SIGNIFICANT_DISTRESS",
+      "expected_for_present": "Yes"
+    },
+    {
+      "question_id": "L3_ANX_GAD_Q012",
+      "signal_code": "SIG_DURATION_6_MONTHS",
+      "expected_for_present": "Yes"
+    },
+    {
+      "question_id": "L3_ANX_GAD_Q014_IMPAIR",
+      "signal_code": "SIG_FUNCTION_CLINICALLY_SIGNIFICANT_DISTRESS",
+      "expected_for_present": "Yes"
+    },
+    {
+      "question_id": "L3_ANX_PD_Q002",
+      "signal_code": "SIG_ANXIETY_AUTONOMIC_AROUSAL",
+      "expected_for_present": "Yes"
+    },
+    {
+      "question_id": "L3_ANX_PD_Q004",
+      "signal_code": "SIG_ANXIETY_AUTONOMIC_AROUSAL",
+      "expected_for_present": "Yes"
+    },
+    {
+      "question_id": "L3_ANX_PD_Q005",
+      "signal_code": "SIG_ANXIETY_AUTONOMIC_AROUSAL",
+      "expected_for_present": "Yes"
+    },
+    {
+      "question_id": "L3_ANX_PD_Q016",
+      "signal_code": "SIG_ANXIETY_AUTONOMIC_AROUSAL",
+      "expected_for_present": "Yes"
+    },
+    {
+      "question_id": "L3_ANX_PD_Q017",
+      "signal_code": "SIG_ANXIETY_AUTONOMIC_AROUSAL",
+      "expected_for_present": "Yes"
+    },
+    {
+      "question_id": "L3_ANX_PD_Q019",
+      "signal_code": "SIG_ANXIETY_AUTONOMIC_AROUSAL",
+      "expected_for_present": "Yes"
+    },
+    {
+      "question_id": "L3_BP_BP2_Q004",
+      "signal_code": "SIG_MANIA_GRANDIOSE_BEHAVIOR",
+      "expected_for_present": "Yes"
+    },
+    {
+      "question_id": "L3_BP_BP2_Q005",
+      "signal_code": "SIG_ANHEDONIA",
+      "expected_for_present": "Yes"
+    },
+    {
+      "question_id": "L3_BP_BP2_Q006",
+      "signal_code": "SIG_FUNCTION_WORK",
+      "expected_for_present": "Yes"
+    },
+    {
+      "question_id": "L3_TRAUMA_PTSD_D1",
+      "signal_code": "SIG_SELF_WORTHLESSNESS",
+      "expected_for_present": "Yes"
+    },
+    {
+      "question_id": "L3_TRAUMA_PTSD_D2",
+      "signal_code": "SIG_SELF_EXCESSIVE_GUILT",
+      "expected_for_present": "Yes"
+    },
+    {
+      "question_id": "L3_TRAUMA_PTSD_D3",
+      "signal_code": "SIG_TRAUMA_IRRITABILITY",
+      "expected_for_present": "Yes"
+    },
+    {
+      "question_id": "L3_TRAUMA_PTSD_D4",
+      "signal_code": "SIG_ANHEDONIA",
+      "expected_for_present": "Yes"
+    },
+    {
+      "question_id": "L3_TRAUMA_PTSD_E3",
+      "signal_code": "SIG_ANXIETY_HYPERVIGILANCE",
+      "expected_for_present": "Yes"
+    },
+    {
+      "question_id": "L3_TRAUMA_PTSD_E5",
+      "signal_code": "SIG_COGNITION_CONCENTRATION",
+      "expected_for_present": "Yes"
+    },
+    {
+      "question_id": "L3_TRAUMA_PTSD_E6",
+      "signal_code": "SIG_SLEEP_DISTURBANCE",
+      "expected_for_present": "Yes"
+    },
+    {
+      "question_id": "L3_TRAUMA_PTSD_IMPAIR",
+      "signal_code": "SIG_FUNCTION_CLINICALLY_SIGNIFICANT_DISTRESS",
+      "expected_for_present": "Yes"
+    },
+    {
+      "question_id": "L3_DD_PDD_Q001",
+      "signal_code": "SIG_MOOD_PERSISTENT_LOW",
+      "expected_for_present": "Yes"
+    },
+    {
+      "question_id": "L3_DD_PDD_Q003",
+      "signal_code": "SIG_APPETITE_WEIGHT_CHANGE",
+      "expected_for_present": "Yes"
+    },
+    {
+      "question_id": "L3_DD_PDD_Q004",
+      "signal_code": "SIG_SLEEP_DISTURBANCE",
+      "expected_for_present": "Yes"
+    },
+    {
+      "question_id": "L3_DD_PDD_Q005",
+      "signal_code": "SIG_ENERGY_FATIGUE",
+      "expected_for_present": "Yes"
+    },
+    {
+      "question_id": "L3_DD_PDD_Q006",
+      "signal_code": "SIG_SELF_WORTHLESSNESS",
+      "expected_for_present": "Yes"
+    },
+    {
+      "question_id": "L3_DD_PDD_Q007",
+      "signal_code": "SIG_COGNITION_CONCENTRATION",
+      "expected_for_present": "Yes"
+    },
+    {
+      "question_id": "L3_DD_PDD_Q008",
+      "signal_code": "SIG_MOOD_DEPRESSED",
+      "expected_for_present": "Yes"
+    },
+    {
+      "question_id": "L3_DD_PDD_Q010",
+      "signal_code": "SIG_FUNCTION_WORK",
+      "expected_for_present": "Yes"
+    }
+  ]
+}

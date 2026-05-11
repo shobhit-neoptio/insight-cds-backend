@@ -1,0 +1,2 @@
+{% from 'pdf/blocks/_check_list.html.j2' import render_checks %}
+{{ render_checks(entry.block.items, empty_msg='No specification-compliance checks were run for this assessment.') }}

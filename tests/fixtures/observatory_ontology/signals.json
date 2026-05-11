@@ -1,0 +1,979 @@
+{
+  "version": "2.0",
+  "domain": "canonical",
+  "signals": [
+    {
+      "code": "SIG_MOOD_DEPRESSED",
+      "label": "Depressed mood",
+      "domain": "mood",
+      "criteria_ref": "",
+      "display_order": 1
+    },
+    {
+      "code": "SIG_MOOD_PERSISTENT_LOW",
+      "label": "Persistent low mood",
+      "domain": "mood",
+      "criteria_ref": "",
+      "display_order": 2
+    },
+    {
+      "code": "SIG_MOOD_IRRITABLE",
+      "label": "Irritable mood",
+      "domain": "mood",
+      "criteria_ref": "",
+      "display_order": 3
+    },
+    {
+      "code": "SIG_MOOD_ELEVATED",
+      "label": "Elevated mood",
+      "domain": "mood",
+      "criteria_ref": "",
+      "display_order": 4
+    },
+    {
+      "code": "SIG_MOOD_EXPANSIVE",
+      "label": "Expansive mood",
+      "domain": "mood",
+      "criteria_ref": "",
+      "display_order": 5
+    },
+    {
+      "code": "SIG_MOOD_LABILE",
+      "label": "Mood lability",
+      "domain": "mood",
+      "criteria_ref": "",
+      "display_order": 6
+    },
+    {
+      "code": "SIG_ANHEDONIA",
+      "label": "Anhedonia",
+      "domain": "mood",
+      "criteria_ref": "",
+      "display_order": 7
+    },
+    {
+      "code": "SIG_EMOTIONAL_NUMBING",
+      "label": "Emotional numbing",
+      "domain": "mood",
+      "criteria_ref": "",
+      "display_order": 8
+    },
+    {
+      "code": "SIG_AFFECT_BLUNTED",
+      "label": "Blunted or flat affect",
+      "domain": "mood",
+      "criteria_ref": "",
+      "display_order": 9
+    },
+    {
+      "code": "SIG_ENERGY_FATIGUE",
+      "label": "Fatigue or low energy",
+      "domain": "energy",
+      "criteria_ref": "",
+      "display_order": 10
+    },
+    {
+      "code": "SIG_PSYCHOMOTOR_AGITATION",
+      "label": "Psychomotor agitation",
+      "domain": "energy",
+      "criteria_ref": "",
+      "display_order": 11
+    },
+    {
+      "code": "SIG_PSYCHOMOTOR_RETARDATION",
+      "label": "Psychomotor retardation",
+      "domain": "energy",
+      "criteria_ref": "",
+      "display_order": 12
+    },
+    {
+      "code": "SIG_PSYCHOMOTOR_CHANGE",
+      "label": "Psychomotor change",
+      "domain": "energy",
+      "criteria_ref": "",
+      "display_order": 13
+    },
+    {
+      "code": "SIG_ACTIVITY_INCREASED",
+      "label": "Increased goal-directed activity",
+      "domain": "energy",
+      "criteria_ref": "",
+      "display_order": 14
+    },
+    {
+      "code": "SIG_RESTLESSNESS",
+      "label": "Restlessness",
+      "domain": "energy",
+      "criteria_ref": "",
+      "display_order": 15
+    },
+    {
+      "code": "SIG_SLEEP_INSOMNIA",
+      "label": "Insomnia",
+      "domain": "sleep",
+      "criteria_ref": "",
+      "display_order": 16
+    },
+    {
+      "code": "SIG_SLEEP_INITIAL_INSOMNIA",
+      "label": "Initial insomnia",
+      "domain": "sleep",
+      "criteria_ref": "",
+      "display_order": 17
+    },
+    {
+      "code": "SIG_SLEEP_MIDDLE_INSOMNIA",
+      "label": "Middle insomnia",
+      "domain": "sleep",
+      "criteria_ref": "",
+      "display_order": 18
+    },
+    {
+      "code": "SIG_SLEEP_TERMINAL_INSOMNIA",
+      "label": "Terminal insomnia",
+      "domain": "sleep",
+      "criteria_ref": "",
+      "display_order": 19
+    },
+    {
+      "code": "SIG_SLEEP_HYPERSOMNIA",
+      "label": "Hypersomnia",
+      "domain": "sleep",
+      "criteria_ref": "",
+      "display_order": 20
+    },
+    {
+      "code": "SIG_SLEEP_DISTURBANCE",
+      "label": "Sleep disturbance",
+      "domain": "sleep",
+      "criteria_ref": "",
+      "display_order": 21
+    },
+    {
+      "code": "SIG_SLEEP_REDUCED_NEED",
+      "label": "Reduced need for sleep",
+      "domain": "sleep",
+      "criteria_ref": "",
+      "display_order": 22
+    },
+    {
+      "code": "SIG_SLEEP_NIGHTMARES",
+      "label": "Nightmares",
+      "domain": "sleep",
+      "criteria_ref": "",
+      "display_order": 23
+    },
+    {
+      "code": "SIG_APPETITE_INCREASE",
+      "label": "Increased appetite",
+      "domain": "appetite",
+      "criteria_ref": "",
+      "display_order": 24
+    },
+    {
+      "code": "SIG_APPETITE_DECREASE",
+      "label": "Decreased appetite",
+      "domain": "appetite",
+      "criteria_ref": "",
+      "display_order": 25
+    },
+    {
+      "code": "SIG_APPETITE_WEIGHT_CHANGE",
+      "label": "Appetite or weight change",
+      "domain": "appetite",
+      "criteria_ref": "",
+      "display_order": 26
+    },
+    {
+      "code": "SIG_WEIGHT_GAIN",
+      "label": "Weight gain",
+      "domain": "appetite",
+      "criteria_ref": "",
+      "display_order": 27
+    },
+    {
+      "code": "SIG_WEIGHT_LOSS",
+      "label": "Weight loss",
+      "domain": "appetite",
+      "criteria_ref": "",
+      "display_order": 28
+    },
+    {
+      "code": "SIG_BINGE_EATING",
+      "label": "Binge eating",
+      "domain": "appetite",
+      "criteria_ref": "",
+      "display_order": 29
+    },
+    {
+      "code": "SIG_RESTRICTIVE_EATING",
+      "label": "Restrictive eating",
+      "domain": "appetite",
+      "criteria_ref": "",
+      "display_order": 30
+    },
+    {
+      "code": "SIG_PURGING_BEHAVIOR",
+      "label": "Purging behavior",
+      "domain": "appetite",
+      "criteria_ref": "",
+      "display_order": 31
+    },
+    {
+      "code": "SIG_BODY_IMAGE_DISTORTION",
+      "label": "Body image distortion",
+      "domain": "appetite",
+      "criteria_ref": "",
+      "display_order": 32
+    },
+    {
+      "code": "SIG_COGNITION_CONCENTRATION",
+      "label": "Concentration impairment",
+      "domain": "cognition",
+      "criteria_ref": "",
+      "display_order": 33
+    },
+    {
+      "code": "SIG_COGNITION_INDECISIVENESS",
+      "label": "Indecisiveness",
+      "domain": "cognition",
+      "criteria_ref": "",
+      "display_order": 34
+    },
+    {
+      "code": "SIG_COGNITION_MEMORY",
+      "label": "Memory impairment",
+      "domain": "cognition",
+      "criteria_ref": "",
+      "display_order": 35
+    },
+    {
+      "code": "SIG_COGNITION_DISTRACTIBILITY",
+      "label": "Distractibility",
+      "domain": "cognition",
+      "criteria_ref": "",
+      "display_order": 36
+    },
+    {
+      "code": "SIG_COGNITION_RACING_THOUGHTS",
+      "label": "Racing thoughts",
+      "domain": "cognition",
+      "criteria_ref": "",
+      "display_order": 37
+    },
+    {
+      "code": "SIG_COGNITION_SLOW_THINKING",
+      "label": "Slowed thinking",
+      "domain": "cognition",
+      "criteria_ref": "",
+      "display_order": 38
+    },
+    {
+      "code": "SIG_COGNITION_DISORGANIZED",
+      "label": "Disorganized thinking",
+      "domain": "cognition",
+      "criteria_ref": "",
+      "display_order": 39
+    },
+    {
+      "code": "SIG_SELF_WORTHLESSNESS",
+      "label": "Worthlessness",
+      "domain": "self_concept",
+      "criteria_ref": "",
+      "display_order": 40
+    },
+    {
+      "code": "SIG_SELF_EXCESSIVE_GUILT",
+      "label": "Excessive guilt",
+      "domain": "self_concept",
+      "criteria_ref": "",
+      "display_order": 41
+    },
+    {
+      "code": "SIG_SELF_LOW_ESTEEM",
+      "label": "Low self-esteem",
+      "domain": "self_concept",
+      "criteria_ref": "",
+      "display_order": 42
+    },
+    {
+      "code": "SIG_SELF_GRANDIOSITY",
+      "label": "Grandiosity",
+      "domain": "self_concept",
+      "criteria_ref": "",
+      "display_order": 43
+    },
+    {
+      "code": "SIG_SELF_IDENTITY_DISTURBANCE",
+      "label": "Identity disturbance",
+      "domain": "self_concept",
+      "criteria_ref": "",
+      "display_order": 44
+    },
+    {
+      "code": "SIG_SAFETY_PASSIVE_DEATH_WISH",
+      "label": "Passive wish to die",
+      "domain": "safety",
+      "criteria_ref": "",
+      "display_order": 45
+    },
+    {
+      "code": "SIG_SAFETY_SUICIDAL_IDEATION",
+      "label": "Suicidal ideation",
+      "domain": "safety",
+      "criteria_ref": "",
+      "display_order": 46
+    },
+    {
+      "code": "SIG_SAFETY_SUICIDAL_PLAN",
+      "label": "Suicidal plan",
+      "domain": "safety",
+      "criteria_ref": "",
+      "display_order": 47
+    },
+    {
+      "code": "SIG_SAFETY_SUICIDAL_INTENT",
+      "label": "Suicidal intent",
+      "domain": "safety",
+      "criteria_ref": "",
+      "display_order": 48
+    },
+    {
+      "code": "SIG_SAFETY_ATTEMPT_HISTORY",
+      "label": "History of suicide attempt",
+      "domain": "safety",
+      "criteria_ref": "",
+      "display_order": 49
+    },
+    {
+      "code": "SIG_SAFETY_SELF_HARM",
+      "label": "Non-suicidal self-injury",
+      "domain": "safety",
+      "criteria_ref": "",
+      "display_order": 50
+    },
+    {
+      "code": "SIG_SAFETY_COMMAND_HALLUCINATIONS",
+      "label": "Command hallucinations to harm",
+      "domain": "safety",
+      "criteria_ref": "",
+      "display_order": 51
+    },
+    {
+      "code": "SIG_SAFETY_SEVERE_AGITATION",
+      "label": "Severe agitation",
+      "domain": "safety",
+      "criteria_ref": "",
+      "display_order": 52
+    },
+    {
+      "code": "SIG_SAFETY_IMPULSIVE_RISK",
+      "label": "High-risk impulsive behavior",
+      "domain": "safety",
+      "criteria_ref": "",
+      "display_order": 53
+    },
+    {
+      "code": "SIG_ANXIETY_EXCESSIVE_WORRY",
+      "label": "Excessive worry",
+      "domain": "anxiety",
+      "criteria_ref": "",
+      "display_order": 54
+    },
+    {
+      "code": "SIG_ANXIETY_UNCONTROLLABLE_WORRY",
+      "label": "Difficulty controlling worry",
+      "domain": "anxiety",
+      "criteria_ref": "",
+      "display_order": 55
+    },
+    {
+      "code": "SIG_ANXIETY_MUSCLE_TENSION",
+      "label": "Muscle tension",
+      "domain": "anxiety",
+      "criteria_ref": "",
+      "display_order": 56
+    },
+    {
+      "code": "SIG_ANXIETY_HYPERVIGILANCE",
+      "label": "Hypervigilance",
+      "domain": "anxiety",
+      "criteria_ref": "",
+      "display_order": 57
+    },
+    {
+      "code": "SIG_ANXIETY_STARTLE",
+      "label": "Exaggerated startle response",
+      "domain": "anxiety",
+      "criteria_ref": "",
+      "display_order": 58
+    },
+    {
+      "code": "SIG_ANXIETY_AUTONOMIC_AROUSAL",
+      "label": "Autonomic arousal",
+      "domain": "anxiety",
+      "criteria_ref": "",
+      "display_order": 59
+    },
+    {
+      "code": "SIG_PANIC_ATTACK",
+      "label": "Panic attack",
+      "domain": "panic",
+      "criteria_ref": "",
+      "display_order": 60
+    },
+    {
+      "code": "SIG_PANIC_PALPITATIONS",
+      "label": "Palpitations during attack",
+      "domain": "panic",
+      "criteria_ref": "",
+      "display_order": 61
+    },
+    {
+      "code": "SIG_PANIC_SHORTNESS_BREATH",
+      "label": "Shortness of breath during attack",
+      "domain": "panic",
+      "criteria_ref": "",
+      "display_order": 62
+    },
+    {
+      "code": "SIG_PANIC_CHEST_PAIN",
+      "label": "Chest pain during attack",
+      "domain": "panic",
+      "criteria_ref": "",
+      "display_order": 63
+    },
+    {
+      "code": "SIG_PANIC_DIZZINESS",
+      "label": "Dizziness during attack",
+      "domain": "panic",
+      "criteria_ref": "",
+      "display_order": 64
+    },
+    {
+      "code": "SIG_PANIC_DEREALIZATION",
+      "label": "Derealization during attack",
+      "domain": "panic",
+      "criteria_ref": "",
+      "display_order": 65
+    },
+    {
+      "code": "SIG_PANIC_FEAR_DYING",
+      "label": "Fear of dying during attack",
+      "domain": "panic",
+      "criteria_ref": "",
+      "display_order": 66
+    },
+    {
+      "code": "SIG_PANIC_FEAR_LOSING_CONTROL",
+      "label": "Fear of losing control during attack",
+      "domain": "panic",
+      "criteria_ref": "",
+      "display_order": 67
+    },
+    {
+      "code": "SIG_PANIC_ANTICIPATORY_WORRY",
+      "label": "Anticipatory worry about attacks",
+      "domain": "panic",
+      "criteria_ref": "",
+      "display_order": 68
+    },
+    {
+      "code": "SIG_PANIC_BEHAVIOR_CHANGE",
+      "label": "Behavior change related to panic",
+      "domain": "panic",
+      "criteria_ref": "",
+      "display_order": 69
+    },
+    {
+      "code": "SIG_FEAR_SOCIAL",
+      "label": "Social fear or anxiety",
+      "domain": "fear_avoidance",
+      "criteria_ref": "",
+      "display_order": 70
+    },
+    {
+      "code": "SIG_FEAR_SOCIAL_AVOIDANCE",
+      "label": "Social avoidance",
+      "domain": "fear_avoidance",
+      "criteria_ref": "",
+      "display_order": 71
+    },
+    {
+      "code": "SIG_FEAR_PHOBIC",
+      "label": "Phobic fear",
+      "domain": "fear_avoidance",
+      "criteria_ref": "",
+      "display_order": 72
+    },
+    {
+      "code": "SIG_FEAR_PHOBIC_AVOIDANCE",
+      "label": "Phobic avoidance",
+      "domain": "fear_avoidance",
+      "criteria_ref": "",
+      "display_order": 73
+    },
+    {
+      "code": "SIG_FEAR_AGORAPHOBIC",
+      "label": "Agoraphobic fear",
+      "domain": "fear_avoidance",
+      "criteria_ref": "",
+      "display_order": 74
+    },
+    {
+      "code": "SIG_FEAR_AGORAPHOBIC_AVOIDANCE",
+      "label": "Agoraphobic avoidance",
+      "domain": "fear_avoidance",
+      "criteria_ref": "",
+      "display_order": 75
+    },
+    {
+      "code": "SIG_FEAR_SEPARATION",
+      "label": "Separation anxiety",
+      "domain": "fear_avoidance",
+      "criteria_ref": "",
+      "display_order": 76
+    },
+    {
+      "code": "SIG_FEAR_DISPROPORTIONATE",
+      "label": "Fear disproportionate to actual threat",
+      "domain": "fear_avoidance",
+      "criteria_ref": "",
+      "display_order": 77
+    },
+    {
+      "code": "SIG_FEAR_DURATION_6MO",
+      "label": "Fear duration 6 months or more",
+      "domain": "fear_avoidance",
+      "criteria_ref": "",
+      "display_order": 78
+    },
+    {
+      "code": "SIG_TRAUMA_EXPOSURE",
+      "label": "Trauma exposure",
+      "domain": "trauma",
+      "criteria_ref": "",
+      "display_order": 79
+    },
+    {
+      "code": "SIG_TRAUMA_INTRUSIVE_MEMORIES",
+      "label": "Intrusive memories",
+      "domain": "trauma",
+      "criteria_ref": "",
+      "display_order": 80
+    },
+    {
+      "code": "SIG_TRAUMA_FLASHBACKS",
+      "label": "Flashbacks",
+      "domain": "trauma",
+      "criteria_ref": "",
+      "display_order": 81
+    },
+    {
+      "code": "SIG_TRAUMA_NIGHTMARES",
+      "label": "Trauma-related nightmares",
+      "domain": "trauma",
+      "criteria_ref": "",
+      "display_order": 82
+    },
+    {
+      "code": "SIG_TRAUMA_AVOIDANCE",
+      "label": "Trauma avoidance",
+      "domain": "trauma",
+      "criteria_ref": "",
+      "display_order": 83
+    },
+    {
+      "code": "SIG_TRAUMA_NUMBING",
+      "label": "Emotional numbing post-trauma",
+      "domain": "trauma",
+      "criteria_ref": "",
+      "display_order": 84
+    },
+    {
+      "code": "SIG_TRAUMA_HYPERAROUSAL",
+      "label": "Trauma-related hyperarousal",
+      "domain": "trauma",
+      "criteria_ref": "",
+      "display_order": 85
+    },
+    {
+      "code": "SIG_TRAUMA_IRRITABILITY",
+      "label": "Irritability or aggression post-trauma",
+      "domain": "trauma",
+      "criteria_ref": "",
+      "display_order": 86
+    },
+    {
+      "code": "SIG_TRAUMA_RECKLESS_BEHAVIOR",
+      "label": "Reckless behavior post-trauma",
+      "domain": "trauma",
+      "criteria_ref": "",
+      "display_order": 87
+    },
+    {
+      "code": "SIG_PSYCH_DELUSIONS",
+      "label": "Delusions",
+      "domain": "psychosis",
+      "criteria_ref": "",
+      "display_order": 88
+    },
+    {
+      "code": "SIG_PSYCH_PERSECUTORY_DELUSIONS",
+      "label": "Persecutory delusions",
+      "domain": "psychosis",
+      "criteria_ref": "",
+      "display_order": 89
+    },
+    {
+      "code": "SIG_PSYCH_GRANDIOSE_DELUSIONS",
+      "label": "Grandiose delusions",
+      "domain": "psychosis",
+      "criteria_ref": "",
+      "display_order": 90
+    },
+    {
+      "code": "SIG_PSYCH_HALLUCINATIONS",
+      "label": "Hallucinations",
+      "domain": "psychosis",
+      "criteria_ref": "",
+      "display_order": 91
+    },
+    {
+      "code": "SIG_PSYCH_AUDITORY_HALLUCINATIONS",
+      "label": "Auditory hallucinations",
+      "domain": "psychosis",
+      "criteria_ref": "",
+      "display_order": 92
+    },
+    {
+      "code": "SIG_PSYCH_VISUAL_HALLUCINATIONS",
+      "label": "Visual hallucinations",
+      "domain": "psychosis",
+      "criteria_ref": "",
+      "display_order": 93
+    },
+    {
+      "code": "SIG_PSYCH_DISORGANIZED_SPEECH",
+      "label": "Disorganized speech",
+      "domain": "psychosis",
+      "criteria_ref": "",
+      "display_order": 94
+    },
+    {
+      "code": "SIG_PSYCH_DISORGANIZED_BEHAVIOR",
+      "label": "Disorganized behavior",
+      "domain": "psychosis",
+      "criteria_ref": "",
+      "display_order": 95
+    },
+    {
+      "code": "SIG_PSYCH_NEGATIVE_SYMPTOMS",
+      "label": "Negative symptoms",
+      "domain": "psychosis",
+      "criteria_ref": "",
+      "display_order": 96
+    },
+    {
+      "code": "SIG_PSYCH_SOCIAL_WITHDRAWAL",
+      "label": "Social withdrawal",
+      "domain": "psychosis",
+      "criteria_ref": "",
+      "display_order": 97
+    },
+    {
+      "code": "SIG_MANIA_PRESSURED_SPEECH",
+      "label": "Pressured speech",
+      "domain": "mania",
+      "criteria_ref": "",
+      "display_order": 98
+    },
+    {
+      "code": "SIG_MANIA_FLIGHT_OF_IDEAS",
+      "label": "Flight of ideas",
+      "domain": "mania",
+      "criteria_ref": "",
+      "display_order": 99
+    },
+    {
+      "code": "SIG_MANIA_RISKY_BEHAVIOR",
+      "label": "Risky or impulsive behavior",
+      "domain": "mania",
+      "criteria_ref": "",
+      "display_order": 100
+    },
+    {
+      "code": "SIG_MANIA_SPENDING_SPREE",
+      "label": "Spending sprees",
+      "domain": "mania",
+      "criteria_ref": "",
+      "display_order": 101
+    },
+    {
+      "code": "SIG_MANIA_HYPERSEXUALITY",
+      "label": "Hypersexuality",
+      "domain": "mania",
+      "criteria_ref": "",
+      "display_order": 102
+    },
+    {
+      "code": "SIG_MANIA_GRANDIOSE_BEHAVIOR",
+      "label": "Grandiose behavior",
+      "domain": "mania",
+      "criteria_ref": "",
+      "display_order": 103
+    },
+    {
+      "code": "SIG_MANIA_EPISODE_DURATION_MANIC",
+      "label": "Manic episode duration threshold",
+      "domain": "mania",
+      "criteria_ref": "",
+      "display_order": 104
+    },
+    {
+      "code": "SIG_MANIA_EPISODE_DURATION_HYPOMANIC",
+      "label": "Hypomanic episode duration threshold",
+      "domain": "mania",
+      "criteria_ref": "",
+      "display_order": 105
+    },
+    {
+      "code": "SIG_MANIA_HOSPITALIZATION",
+      "label": "Hospitalization for manic episode",
+      "domain": "mania",
+      "criteria_ref": "",
+      "display_order": 106
+    },
+    {
+      "code": "SIG_MANIA_EPISODE_IMPAIRMENT",
+      "label": "Manic episode functional impairment",
+      "domain": "mania",
+      "criteria_ref": "",
+      "display_order": 107
+    },
+    {
+      "code": "SIG_OCD_INTRUSIVE_THOUGHTS",
+      "label": "Intrusive thoughts",
+      "domain": "ocd",
+      "criteria_ref": "",
+      "display_order": 108
+    },
+    {
+      "code": "SIG_OCD_OBSESSIONS",
+      "label": "Obsessions",
+      "domain": "ocd",
+      "criteria_ref": "",
+      "display_order": 109
+    },
+    {
+      "code": "SIG_OCD_COMPULSIONS",
+      "label": "Compulsions",
+      "domain": "ocd",
+      "criteria_ref": "",
+      "display_order": 110
+    },
+    {
+      "code": "SIG_OCD_RITUALISTIC_BEHAVIOR",
+      "label": "Ritualistic behavior",
+      "domain": "ocd",
+      "criteria_ref": "",
+      "display_order": 111
+    },
+    {
+      "code": "SIG_OCD_CHECKING",
+      "label": "Checking behavior",
+      "domain": "ocd",
+      "criteria_ref": "",
+      "display_order": 112
+    },
+    {
+      "code": "SIG_OCD_CONTAMINATION_FEAR",
+      "label": "Contamination fear",
+      "domain": "ocd",
+      "criteria_ref": "",
+      "display_order": 113
+    },
+    {
+      "code": "SIG_OCD_SYMMETRY_COMPULSION",
+      "label": "Symmetry or ordering compulsion",
+      "domain": "ocd",
+      "criteria_ref": "",
+      "display_order": 114
+    },
+    {
+      "code": "SIG_DISSOCIATION_DEPERSONALIZATION",
+      "label": "Depersonalization",
+      "domain": "dissociation",
+      "criteria_ref": "",
+      "display_order": 115
+    },
+    {
+      "code": "SIG_DISSOCIATION_DEREALIZATION",
+      "label": "Derealization",
+      "domain": "dissociation",
+      "criteria_ref": "",
+      "display_order": 116
+    },
+    {
+      "code": "SIG_DISSOCIATION_AMNESIA",
+      "label": "Dissociative amnesia",
+      "domain": "dissociation",
+      "criteria_ref": "",
+      "display_order": 117
+    },
+    {
+      "code": "SIG_DISSOCIATION_IDENTITY_DISRUPTION",
+      "label": "Identity disruption",
+      "domain": "dissociation",
+      "criteria_ref": "",
+      "display_order": 118
+    },
+    {
+      "code": "SIG_GAMBLING_BEHAVIOR",
+      "label": "Problematic gambling behavior",
+      "domain": "substance",
+      "criteria_ref": "",
+      "display_order": 119
+    },
+    {
+      "code": "SIG_GAMBLING_LOSS_OF_CONTROL",
+      "label": "Loss of control over gambling",
+      "domain": "substance",
+      "criteria_ref": "",
+      "display_order": 120
+    },
+    {
+      "code": "SIG_SUBSTANCE_HEAVY_USE",
+      "label": "Heavy or excessive substance use",
+      "domain": "substance",
+      "criteria_ref": "",
+      "display_order": 121
+    },
+    {
+      "code": "SIG_SUBSTANCE_USE",
+      "label": "Substance use",
+      "domain": "substance",
+      "criteria_ref": "",
+      "display_order": 122
+    },
+    {
+      "code": "SIG_SUBSTANCE_CRAVING",
+      "label": "Substance craving",
+      "domain": "substance",
+      "criteria_ref": "",
+      "display_order": 123
+    },
+    {
+      "code": "SIG_SUBSTANCE_TOLERANCE",
+      "label": "Substance tolerance",
+      "domain": "substance",
+      "criteria_ref": "",
+      "display_order": 124
+    },
+    {
+      "code": "SIG_SUBSTANCE_WITHDRAWAL",
+      "label": "Substance withdrawal",
+      "domain": "substance",
+      "criteria_ref": "",
+      "display_order": 125
+    },
+    {
+      "code": "SIG_SUBSTANCE_LOSS_OF_CONTROL",
+      "label": "Loss of control over substance use",
+      "domain": "substance",
+      "criteria_ref": "",
+      "display_order": 126
+    },
+    {
+      "code": "SIG_SUBSTANCE_CONTINUED_DESPITE_HARM",
+      "label": "Continued use despite harm",
+      "domain": "substance",
+      "criteria_ref": "",
+      "display_order": 127
+    },
+    {
+      "code": "SIG_FUNCTION_WORK",
+      "label": "Occupational impairment",
+      "domain": "function",
+      "criteria_ref": "",
+      "display_order": 128
+    },
+    {
+      "code": "SIG_FUNCTION_SOCIAL",
+      "label": "Social impairment",
+      "domain": "function",
+      "criteria_ref": "",
+      "display_order": 129
+    },
+    {
+      "code": "SIG_FUNCTION_DAILY_ACTIVITY",
+      "label": "Daily activity impairment",
+      "domain": "function",
+      "criteria_ref": "",
+      "display_order": 130
+    },
+    {
+      "code": "SIG_FUNCTION_CLINICALLY_SIGNIFICANT_DISTRESS",
+      "label": "Clinically significant distress",
+      "domain": "function",
+      "criteria_ref": "",
+      "display_order": 131
+    },
+    {
+      "code": "SIG_DURATION_2_WEEKS",
+      "label": "Duration 2 weeks or more",
+      "domain": "course",
+      "criteria_ref": "",
+      "display_order": 132
+    },
+    {
+      "code": "SIG_DURATION_6_MONTHS",
+      "label": "Duration 6 months or more",
+      "domain": "course",
+      "criteria_ref": "",
+      "display_order": 133
+    },
+    {
+      "code": "SIG_COURSE_EPISODIC",
+      "label": "Episodic pattern",
+      "domain": "course",
+      "criteria_ref": "",
+      "display_order": 134
+    },
+    {
+      "code": "SIG_COURSE_CHRONIC",
+      "label": "Chronic pattern",
+      "domain": "course",
+      "criteria_ref": "",
+      "display_order": 135
+    },
+    {
+      "code": "SIG_COURSE_RECURRENT",
+      "label": "Recurrent episodes",
+      "domain": "course",
+      "criteria_ref": "",
+      "display_order": 136
+    },
+    {
+      "code": "SIG_DIFFERENTIAL_MEDICATION_INDUCED",
+      "label": "Medication-induced",
+      "domain": "differential",
+      "criteria_ref": "",
+      "display_order": 137
+    },
+    {
+      "code": "SIG_DIFFERENTIAL_SUBSTANCE_INDUCED",
+      "label": "Substance-induced symptoms",
+      "domain": "differential",
+      "criteria_ref": "",
+      "display_order": 138
+    },
+    {
+      "code": "SIG_DIFFERENTIAL_MEDICAL_CONDITION",
+      "label": "General medical condition",
+      "domain": "differential",
+      "criteria_ref": "",
+      "display_order": 139
+    }
+  ]
+}

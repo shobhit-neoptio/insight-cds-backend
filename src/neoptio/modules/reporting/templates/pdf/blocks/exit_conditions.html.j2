@@ -1,0 +1,22 @@
+{% if entry.block.items %}
+<table>
+  <thead>
+    <tr>
+      <th style="width: 28%;">Module</th>
+      <th style="width: 22%;">Reason</th>
+      <th>Detail</th>
+    </tr>
+  </thead>
+  <tbody>
+    {% for ec in entry.block.items %}
+      <tr>
+        <td><span class="code-mono">{{ ec.assessment_code }}</span></td>
+        <td>{{ ec.reason }}</td>
+        <td>{{ ec.detail or '—' }}</td>
+      </tr>
+    {% endfor %}
+  </tbody>
+</table>
+{% else %}
+<p class="muted small">No early-exit conditions were triggered for this assessment.</p>
+{% endif %}

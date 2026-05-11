@@ -1,0 +1,31 @@
+{% if entry.block['items']|length == 0 %}
+  <p class="muted">No assessment modules were executed.</p>
+{% else %}
+  <table>
+    <thead>
+      <tr>
+        <th>Assessment</th><th>Level</th><th>Status</th>
+        <th>Progress</th><th>Findings</th><th>Exit reason</th>
+      </tr>
+    </thead>
+    <tbody>
+      {% for c in entry.block['items'] | sort(attribute='level') %}
+        <tr>
+          <td>
+            <span class="code-mono">{{ c.assessment_code }}</span>
+            {% if c.assessment_name %}<br/><span class="muted small">{{ c.assessment_name }}</span>{% endif %}
+          </td>
+          <td>{{ c.level }}</td>
+          <td><span class="pill">{{ c.status }}</span></td>
+          <td class="small">{{ c.answered }} / {{ c.asked }}</td>
+          <td class="small">
+            {% if c.produced_findings %}
+              {% for fc in c.produced_findings %}<span class="pill">{{ fc }}</span>{% endfor %}
+            {% else %}—{% endif %}
+          </td>
+          <td class="small">{{ c.exit_reason or '—' }}</td>
+        </tr>
+      {% endfor %}
+    </tbody>
+  </table>
+{% endif %}

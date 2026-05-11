@@ -1,0 +1,208 @@
+{# Shared macros for criterion-level rendering (simulation-system parity).
+   Imported by clinical_impressions.html.j2 and additional_pathways.html.j2.
+#}
+
+{% macro met_count(comps) -%}
+  {%- set ns = namespace(n=0) -%}
+  {%- for c in comps -%}
+    {%- set sc = c.get('score') -%}
+    {%- if sc is not none and (sc | int) >= 1 -%}
+      {%- set ns.n = ns.n + 1 -%}
+    {%- else -%}
+      {%- set raw = (c.get('answer') or '') | string | trim -%}
+      {%- if raw in ['True', 'Yes', '1', 'true', 'yes'] -%}{%- set ns.n = ns.n + 1 -%}{%- endif -%}
+    {%- endif -%}
+  {%- endfor -%}
+  {{- ns.n -}}
+{%- endmacro %}
+
+{% macro is_met_row(c) -%}
+  {%- set sc = c.get('score') -%}
+  {%- if sc is not none and (sc | int) >= 1 -%}
+    true
+  {%- else -%}
+    {%- set raw = (c.get('answer') or '') | string | trim -%}
+    {{- 'true' if raw in ['True', 'Yes', '1', 'true', 'yes'] else 'false' -}}
+  {%- endif -%}
+{%- endmacro %}
+
+{% macro sparkline(met, total, threshold) %}
+  {%- set denom = [threshold or 0, total or 0, 1] | max -%}
+  {%- set pct = [100, ((met / denom) * 100) | round(0, 'floor')] | min -%}
+  {%- if threshold and met >= threshold -%}
+    {%- set tier = 'met' -%}
+  {%- elif met == 0 -%}
+    {%- set tier = 'low' -%}
+  {%- else -%}
+    {%- set tier = 'partial' -%}
+  {%- endif -%}
+  <span class="sparkline">
+    <span class="sparkline-bar">
+      <span class="sparkline-fill threshold-{{ tier }}" style="width: {{ pct }}%;"></span>
+    </span>
+    <span class="sparkline-label">{{ met }}/{{ total or threshold or '?' }}</span>
+    {% if threshold %}<span class="sparkline-threshold">(need {{ threshold }}+)</span>{% endif %}
+  </span>
+{% endmacro %}
+
+{% macro criterion_footer(c) %}
+  {%- set rt = c.get('rule_type') -%}
+  {%- set thr = c.get('threshold') -%}
+  {%- set sym = c.get('symptom_count') -%}
+  {%- if rt == 'symptom_count' and thr is not none -%}
+    {%- if sym is none -%}{%- set sym = met_count(c.get('components') or []) | int -%}{%- endif -%}
+    {{ '✓' if c.get('met') else '✗' }} Need {{ thr }}+ ({{ sym }} met)
+  {%- elif (c.get('components') or []) | length == 1 -%}
+    {{ '✓ Satisfied' if c.get('met') else '✗ Not satisfied' }}
+  {%- else -%}
+    {{ '✓ All required' if c.get('met') else '✗ Not all required' }}
+  {%- endif -%}
+{% endmacro %}
+
+{% macro has_any_core(criteria) -%}
+  {%- set ns = namespace(v=False) -%}
+  {%- for c in criteria -%}
+    {%- for comp in (c.get('components') or []) -%}
+      {%- if comp.get('is_core') -%}{%- set ns.v = True -%}{%- endif -%}
+    {%- endfor -%}
+  {%- endfor -%}
+  {{- 'true' if ns.v else 'false' -}}
+{%- endmacro %}
+
+{% macro component_tooltip(comp) -%}
+  {%- set row_met = is_met_row(comp) == 'true' -%}
+  {%- set ans = (comp.get('answer') or '—') -%}
+  <span class="tt tt--below">
+    <code class="code-mono q-anchor tt-trigger">{{ comp.get('node_id') }}</code>
+    <span class="tt-bubble" role="tooltip">
+      {% if comp.get('question_text') -%}
+        <strong>{{ comp.get('question_text') }}</strong>
+      {%- else -%}
+        <strong>Question {{ comp.get('node_id') }}</strong>
+      {%- endif %}
+      <dl>
+        <dt>Node</dt>
+        <dd><code>{{ comp.get('node_id') }}</code></dd>
+        {% if comp.get('symptom_label') %}
+          <dt>Symptom</dt>
+          <dd>{{ comp.get('symptom_label') }}{% if comp.get('is_core') %}<em> · core</em>{% endif %}</dd>
+        {% endif %}
+        {% if comp.get('dsm_text') %}
+          <dt>DSM</dt>
+          <dd>{{ comp.get('dsm_text') }}</dd>
+        {% endif %}
+        <dt>Answer</dt>
+        <dd>{{ ans }}</dd>
+        {% if comp.get('score') is not none %}
+          <dt>Score</dt>
+          <dd>{{ comp.get('score') }}</dd>
+        {% endif %}
+        <dt>Met</dt>
+        <dd class="{{ 'tt-ok' if row_met else 'tt-bad' }}">{{ 'Yes' if row_met else 'No' }}</dd>
+      </dl>
+    </span>
+  </span>
+{%- endmacro %}
+
+{% macro finding_tooltip(name, code, status_label, status_class, criteria, assessment_code=None, icd10=None, dsm5tr=None) -%}
+  <span class="tt">
+    <span class="finding-name tt-trigger">{{ name }}</span>
+    <span class="tt-bubble" role="tooltip">
+      <strong>{{ name }}</strong>
+      <dl>
+        <dt>Status</dt>
+        <dd class="{{ status_class }}">{{ status_label }}</dd>
+        {% if code %}
+          <dt>Finding</dt>
+          <dd><code>{{ code }}</code></dd>
+        {% endif %}
+        {% if assessment_code %}
+          <dt>Assessment</dt>
+          <dd><code>{{ assessment_code }}</code></dd>
+        {% endif %}
+        {% if icd10 %}
+          <dt>ICD-10</dt>
+          <dd>{{ icd10 }}</dd>
+        {% endif %}
+        {% if dsm5tr %}
+          <dt>DSM-5-TR</dt>
+          <dd>{{ dsm5tr }}</dd>
+        {% endif %}
+      </dl>
+      {% if criteria | length %}
+        <div class="tt-section">Criteria</div>
+        <dl class="tt-criteria">
+          {% for c in criteria %}
+            {% set c_met = c.get('met') %}
+            {% set comps = c.get('components') or [] %}
+            {% set s_count = c.get('symptom_count') if c.get('symptom_count') is not none else met_count(comps) | int %}
+            {% set thr = c.get('threshold') %}
+            <dt class="{{ 'tt-ok' if c_met else 'tt-bad' }}">
+              {{ '✓' if c_met else '✗' }} {{ c.get('label') }}
+            </dt>
+            <dd>
+              {{ s_count }}/{{ comps | length }}
+              {% if thr is not none %}<em> · need {{ thr }}+</em>{% endif %}
+              {% if c.get('description') %} — {{ c.get('description') }}{% endif %}
+            </dd>
+          {% endfor %}
+        </dl>
+      {% endif %}
+    </span>
+  </span>
+{%- endmacro %}
+
+{% macro symptom_table(comps) %}
+  <table class="symptom-table">
+    <thead>
+      <tr>
+        <th style="width: 14%;">Symptom</th>
+        <th style="width: 46%;">Description</th>
+        <th style="width: 26%;">Question</th>
+        <th style="width: 14%; text-align: center;">Met</th>
+      </tr>
+    </thead>
+    <tbody>
+      {% for comp in comps %}
+        {% set row_met = is_met_row(comp) == 'true' %}
+        <tr class="{{ 'row-met' if row_met else 'row-unmet' }}">
+          <td class="symptom-cell">
+            {{ comp.get('symptom_label') or '—' }}{% if comp.get('is_core') %}<em class="core-star"> *</em>{% endif %}
+          </td>
+          <td class="desc-cell">{{ comp.get('dsm_text') or comp.get('question_text') or '—' }}</td>
+          <td>{{ component_tooltip(comp) }}</td>
+          <td style="text-align: center;">
+            <span class="met-indicator {{ 'met-yes' if row_met else 'met-no' }}">{{ '✓' if row_met else '✗' }}</span>
+          </td>
+        </tr>
+      {% endfor %}
+    </tbody>
+  </table>
+{% endmacro %}
+
+{% macro criterion_block(c) %}
+  {% set comps = c.get('components') or [] %}
+  {% set met_n = met_count(comps) | int %}
+  {% set rt = c.get('rule_type') %}
+  {% set thr = c.get('threshold') %}
+  {% set is_met = c.get('met') %}
+  <div class="criterion-block {{ 'criterion-met' if is_met else 'criterion-unmet' }}">
+    <div class="criterion-title-row">
+      <span class="criterion-status {{ 'ok' if is_met else 'bad' }}">{{ '✓' if is_met else '✗' }}</span>
+      <span class="criterion-heading">
+        Criterion {{ c.get('label') }}{% if c.get('description') %}: {{ c.get('description') }}{% endif %}
+      </span>
+      {% if rt == 'symptom_count' %}
+        {{ sparkline(c.get('symptom_count') if c.get('symptom_count') is not none else met_n, comps | length, thr) }}
+      {% endif %}
+    </div>
+
+    {% if comps | length %}
+      {{ symptom_table(comps) }}
+    {% else %}
+      <p class="muted small">No symptom-level rows captured for this criterion.</p>
+    {% endif %}
+
+    <p class="criterion-result {{ 'ok' if is_met else 'bad' }}">{{ criterion_footer(c) }}</p>
+  </div>
+{% endmacro %}

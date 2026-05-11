@@ -1,0 +1,7 @@
+{% set d = entry.block.data %}
+{% if d.title %}<h3>{{ d.title }}</h3>{% endif %}
+{% if d.html %}
+  <div class="disclaimer">{{ d.html | safe }}</div>
+{% else %}
+  <p class="muted small">Disclaimer text inherits from the template-level disclaimer.</p>
+{% endif %}

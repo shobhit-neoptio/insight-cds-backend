@@ -1,0 +1,11 @@
+{% set d = entry.block.data %}
+<div class="kv-grid">
+  <div class="k">Questions asked</div>
+  <div class="v">{{ d.questions_total }}</div>
+  <div class="k">Questions answered</div>
+  <div class="v">{{ d.questions_answered }}</div>
+  <div class="k">Words total</div>
+  <div class="v">{{ d.words_total }}</div>
+  <div class="k">Narrative engagement</div>
+  <div class="v">{{ (d.narrative_engagement * 100) | round(1) }}%</div>
+</div>
